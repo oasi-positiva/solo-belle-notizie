@@ -1,7 +1,25 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "È impossibile starnutire con gli occhi aperti.",
+  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
+  "curiosita": "Sapevi che le mucche hanno migliori amiche e si rilassano quando sono vicine?",
   "notizie": [
+    {
+      "titolo": "Siamo stati a Baden, la città termale della Svizzera dove l’acqua sgorga a 47 gradi (con un magnifico ponte di legno coperto del 1800)",
+      "link": "https://www.greenme.it/viaggi/europa/baden-citta-termale-svizzera/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Baden-7-copertina-Holzbrucke.jpg",
+      "data": "28/11/2026",
+      "categoria": "Mondo",
+      "sommario": "Il nostro viaggio a Baden in Svizzera: alla scoperta della celebre cittadina termale vicina a Zurigo, tra le rovine del castello di Stein, le acque curative,..."
+    },
+    {
+      "titolo": "In Egitto trovati 40 papiri bruciati: erano usati per lanciare maledizioni",
+      "link": "https://www.greenme.it/scienza-e-tecnologia/archeologia/in-egitto-trovati-40-papiri-bruciati-erano-usati-per-lanciare-maledizioni/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/antico-egitto-papiri-con-maledizioni.jpg",
+      "data": "28/11/2026",
+      "categoria": "Mondo",
+      "sommario": "Una scoperta a Tebe rivela quanto fossero diffuse le maledizioni nell'antico Egitto, dove i papiri rituali venivano prodotti in serie"
+    },
     {
       "titolo": "Siamo stati in bici sulla ciclabile della Costa dei Trabocchi: tra tramonti mozzafiato sul mare e la magia dei borghi abruzzesi più belli",
       "link": "https://www.greenme.it/viaggi/italia/ciclabile-costa-dei-trabocchi/",
