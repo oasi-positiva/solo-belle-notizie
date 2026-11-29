@@ -1,7 +1,25 @@
 {
   "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Deborah Winger ha prestato la voce a E.T.",
+  "curiosita": "Fino al 1997, in Danimarca c'erano più maiali che persone.",
   "notizie": [
+    {
+      "titolo": "Siamo stati a Modena alla scoperta delle location della serie tv “La famiglia Panini” (e del segreto della misteriosa Bonissima)",
+      "link": "https://www.greenme.it/viaggi/italia/modenae-location-serie-tv-famiglia-panini/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Modena-2-Duomo-copertina.jpg",
+      "data": "29/11/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Alla scoperta di Modena e dei set della serie tv Rai “La famiglia Panini”: il nostro itinerario tra i tesori della città come Piazza Grande, il Duomo, l'edic..."
+    },
+    {
+      "titolo": "Buone notizie nella storia, 28 novembre",
+      "link": "https://www.goodnewsnetwork.org/events061128/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "28/11/2026",
+      "categoria": "Mondo",
+      "sommario": "Tanti auguri per gli 83 anni al cantautore e compositore Randy Newman. Conosciuto soprattutto per la sua voce inconfondibile e per le colonne sonore di 8 film Pixar, oltre che per Ragtime..."
+    },
     {
       "titolo": "Siamo stati a Baden, la città termale della Svizzera dove l’acqua sgorga a 47 gradi (con un magnifico ponte di legno coperto del 1800)",
       "link": "https://www.greenme.it/viaggi/europa/baden-citta-termale-svizzera/",
