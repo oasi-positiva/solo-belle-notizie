@@ -1,6 +1,6 @@
 {
   "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Sapevi che le mucche hanno migliori amiche e si rilassano quando sono vicine?",
+  "curiosita": "Deborah Winger ha prestato la voce a E.T.",
   "notizie": [
     {
       "titolo": "Siamo stati a Baden, la città termale della Svizzera dove l’acqua sgorga a 47 gradi (con un magnifico ponte di legno coperto del 1800)",
@@ -217,51 +217,6 @@
       "data": "23/11/2026",
       "categoria": "Mondo",
       "sommario": "Una scoperta sorprendente suggerisce che la Via Lattea potrebbe formare stelle in luoghi in cui la maggior parte delle galassie non può farlo. Gli scienziati hanno trovato prove del fatto che una massiccia struttura rotante..."
-    },
-    {
-      "titolo": "Vittoria per i popoli dell’Amazzonia: il Presidente Lula riconosce ufficialmente il Territorio Indigeno Kapôt Nhĩnore",
-      "link": "https://www.greenme.it/lifestyle/costume-e-societa/vittoria-amazzonia-territori-indigeni/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/02/brasile-amazzonia-indigeni.jpg",
-      "data": "22/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Dopo decenni di lotte, arriva la vittoria per il popolo indigeno Mẽbêngôkre: il presidente del Brasile Luiz Inácio Lula da Silva ha firmato l’ordinanza con l..."
-    },
-    {
-      "titolo": "Dalle pale delle turbine eoliche al grafene: la scarica elettrica che potrebbe rivoluzionare il riciclo delle turbine eoliche",
-      "link": "https://www.greenme.it/esg/economia-circolare/dalle-pale-delle-turbine-eoliche-al-grafene-la-scarica-elettrica-che-potrebbe-rivoluzionare-il-riciclo-delle-turbine-eoliche/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/riciclo-delle-pale-eoliche.jpg",
-      "data": "22/11/2026",
-      "categoria": "Società",
-      "sommario": "Una tecnica sperimentale usa un impulso elettrico per trasformare vecchie pale eoliche in materiali riutilizzabili per produrre nuove turbine eoliche"
-    },
-    {
-      "titolo": "La COP31 non riesce a raggiungere un importante accordo sul clima poiché i negoziati mettono in luce profonde divisioni",
-      "link": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "22/11/2026",
-      "categoria": "Mondo",
-      "sommario": "I negoziati non riescono a compiere progressi nella lotta ai cambiamenti climatici dopo una disputa sul riferimento ai combustibili fossili."
-    },
-    {
-      "titolo": "La foresta più antica del mondo ha 390 milioni di anni ed è stata appena scoperta in Inghilterra",
-      "link": "https://www.greenme.it/scienza-e-tecnologia/archeologia/la-foresta-piu-antica-mai-scoperta-ha-390-milioni-di-anni-e-si-trova-in-inghilterra/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/foresta-piu-antica-mai-scoperta.jpg",
-      "data": "22/11/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Avevano tronchi cavi, chiome di rametti e nessuna vera foglia: gli alberi di 390 milioni di anni modificavano i fiumi"
-    },
-    {
-      "titolo": "Numero record di avvistamenti di una rara falena nell'Essex",
-      "link": "https://www.bbc.co.uk/news/articles/c6jrey28gvqxo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "22/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Secondo un'organizzazione benefica, ora esiste una popolazione autosufficiente di falene in una riserva naturale dell'Essex."
     }
   ]
 }
