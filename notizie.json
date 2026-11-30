@@ -1,7 +1,43 @@
 {
-  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Quando il Titanic affondò, a bordo c'erano 2.228 persone. Solo 706 sopravvissero.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "I macachi giapponesi fanno le palle di neve solo per il gusto di giocarci.",
   "notizie": [
+    {
+      "titolo": "How a T-Shirt Startup’s Manifesto Got People Everywhere Rethinking Their Lives",
+      "link": "https://www.goodnewsnetwork.org/how-a-t-shirt-startups-manifesto-got-people-everywhere-rethinking-their-lives/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "23/11/2026",
+      "categoria": "Mondo",
+      "sommario": "Just in time for the holidays, Good News Network has teamed up with Holstee on a curated collection of gifts that celebrate living well. Shop the collection...."
+    },
+    {
+      "titolo": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "30/11/2026",
+      "categoria": "Mondo",
+      "sommario": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments al..."
+    },
+    {
+      "titolo": "Earth's core may be leaking a 4.5-billion-year-old secret",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "23/11/2026",
+      "categoria": "Mondo",
+      "sommario": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and l..."
+    },
+    {
+      "titolo": "A galactic shock wave could rewrite the map of the Milky Way",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261122060329.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "23/11/2026",
+      "categoria": "Mondo",
+      "sommario": "A surprising discovery suggests the Milky Way may be making stars in places where most galaxies cannot. Scientists found evidence that a massive rotating str..."
+    },
     {
       "titolo": "Siamo stati a Modena alla scoperta delle location della serie tv “La famiglia Panini” (e del segreto della misteriosa Bonissima)",
       "link": "https://www.greenme.it/viaggi/italia/modenae-location-serie-tv-famiglia-panini/",
@@ -190,51 +226,6 @@
       "data": "24/11/2026",
       "categoria": "Mondo",
       "sommario": "La palma da cocco viene spesso chiamata l'albero dei 1.000 usi, anche se il \"buono per le tasse scolastiche\" non è di solito uno di questi 1.000. Eppure la Faith Christian Academy..."
-    },
-    {
-      "titolo": "Il nucleo terrestre potrebbe rivelare un segreto risalente a 4,5 miliardi di anni fa",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "23/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati hanno scoperto una traccia di carbonio insolita nelle rocce vulcaniche delle Hawaii, che suggerisce che parte del carbonio terrestre provenga da antichi meteoriti e..."
-    },
-    {
-      "titolo": "Nonna Laurina compie 116 anni: Lucia Laura Sangenito è la donna più longeva d’Italia (e la terza al mondo)",
-      "link": "https://www.greenme.it/lifestyle/costume-e-societa/nonna-laurina-compie-116-anni/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Lucia-Laura-Sangenito.jpg",
-      "data": "23/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Festa grande a Sturno, in provincia di Avellino, per il traguardo di Lucia Laura Sangenito, per tutti Nonna Laurina, che compie 116 anni: è la donna più long..."
-    },
-    {
-      "titolo": "Come il manifesto di una startup di magliette ha spinto le persone di tutto il mondo a riconsiderare le proprie vite",
-      "link": "https://www.goodnewsnetwork.org/how-a-t-shirt-startups-manifesto-got-people-everywhere-rethinking-their-lives/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "23/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Proprio in tempo per le festività, Good News Network ha collaborato con Holstee per creare una collezione selezionata di regali che celebrano il vivere bene. Acquista la collezione..."
-    },
-    {
-      "titolo": "Gli archeologi rivelano che un potente re dell'età del ferro potrebbe essere stato una donna",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "23/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli archeologi hanno scoperto prove del fatto che Verica, il sovrano dell'età del ferro il cui esilio contribuì a scatenare l'invasione della Britannia da parte di Roma nel 43 d.C., era in realtà una donna. ..."
-    },
-    {
-      "titolo": "Un'onda d'urto galattica potrebbe riscrivere la mappa della Via Lattea",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261122060329.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "23/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Una scoperta sorprendente suggerisce che la Via Lattea potrebbe formare stelle in luoghi in cui la maggior parte delle galassie non può farlo. Gli scienziati hanno trovato prove del fatto che una massiccia struttura rotante..."
     }
   ]
 }
