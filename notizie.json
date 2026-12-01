@@ -1,7 +1,34 @@
 {
-  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
-  "curiosita": "Ci sono 1 milione di formiche per ogni essere umano nel mondo.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "Per un certo periodo, il compositore e pianista Frederic Chopin portò la barba solo su un lato del viso, spiegando: \"Non importa, il mio pubblico vede solo il mio lato destro\".",
   "notizie": [
+    {
+      "titolo": "Dicembre è il mese più Hygge dell’anno: 8 piccole cose da fare per ritrovare la felicità",
+      "link": "https://www.greenme.it/lifestyle/costume-e-societa/hygge-tutto-lanno-i-piccoli-piaceri-da-fare-a-dicembre-per-essere-felici/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2022/12/hygge-dicembre.jpg",
+      "data": "01/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Benvenuto dicembre, il mese più Hygge che ci sia! Il Natale è alle porte, come l'arrivo dell'inverno. Pronti per questo splendido periodo? Queste sono solo a..."
+    },
+    {
+      "titolo": "Un'organizzazione benefica sostituisce le tasse scolastiche con le noci di cocco, così tutti gli abitanti dell'isola possono permettersi di andare a scuola",
+      "link": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "24/11/2026",
+      "categoria": "Mondo",
+      "sommario": "La palma da cocco viene spesso chiamata l'albero dei 1.000 usi, anche se il \"buono per le tasse scolastiche\" non è di solito uno di questi 1.000. Eppure la Faith Christian Academy..."
+    },
+    {
+      "titolo": "Quasi 200 persone tratte in salvo da un centro commerciale allagato mentre le perturbazioni causate dalla pioggia continuano",
+      "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "01/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Le strade e le ferrovie rimangono interrotte in alcune zone della Scozia dopo una giornata di piogge torrenziali e alluvioni."
+    },
     {
       "titolo": "600 anni di ricerche sulla felicità collettiva indicano un segreto sorprendentemente semplice",
       "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
@@ -181,42 +208,6 @@
       "data": "25/11/2026",
       "categoria": "Scienza & Tech",
       "sommario": "I positroni sono le controparti di antimateria degli elettroni. I fisici hanno intrappolato un positrone e lo hanno raffreddato a temperature prossime allo zero assoluto. Il positrone è sospeso..."
-    },
-    {
-      "titolo": "Meno reality show e più programmi culturali: dopo la vittoria in Serbia, gli studenti rivoluzionano la tv",
-      "link": "https://www.greenme.it/lifestyle/intrattenimento/rivoluzione-tv-in-serbia-reality/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Serbia-reality.jpg",
-      "data": "24/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Rivoluzione nella tv in Serbia dopo la vittoria della Studentska Lista: reality ridotti a 45 minuti e solo dopo le 23 e il 30% dei palinsesti dedicati alla c..."
-    },
-    {
-      "titolo": "Orrore in un allevamento nel milanese: cani denutriti, farmaci senza prescrizione e una macabra scoperta in una cella frigorifera",
-      "link": "https://www.greenme.it/animali/allevamenti/orrore-allevamento-milanese-corpo-cella-frigorifera/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Cani-allevamento-Milano.jpg",
-      "data": "24/11/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Blitz di Carabinieri NAS, Guardie Zoofile OIPA Milano e Veterinari ATS in un allevamento nel milanese: trovati 10 cani denutriti, medicinali senza ricetta e ..."
-    },
-    {
-      "titolo": "Smascherava la fast fashion, ora il suo brand è nella bufera: Mattia Berveglieri e il caso delle certificazioni tessili di Numb",
-      "link": "https://www.greenme.it/lifestyle/moda/criticava-le-etichette-dei-vestiti-ora-il-suo-brand-e-nella-bufera-mattia-berveglieri-e-il-caso-delle-certificazioni-tessili-di-numb/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Mattia-Berveglieri-numb.jpg",
-      "data": "24/11/2026",
-      "categoria": "Mondo",
-      "sommario": "È diventato famoso per smascherare le etichette dei vestiti e criticare la fast fashion, ma ora Mattia Berveglieri deve rispondere alle accuse sulle certific..."
-    },
-    {
-      "titolo": "Un'organizzazione benefica sostituisce le tasse scolastiche con le noci di cocco, così ogni isolano può permettersi di andare a scuola",
-      "link": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "24/11/2026",
-      "categoria": "Mondo",
-      "sommario": "La palma da cocco viene spesso chiamata l'albero dei 1.000 usi, anche se il \"buono per le tasse scolastiche\" non è di solito uno di questi 1.000. Eppure la Faith Christian Academy..."
     }
   ]
 }
