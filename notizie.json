@@ -1,7 +1,61 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "Per un certo periodo, il compositore e pianista Frederic Chopin portò la barba solo su un lato del viso, spiegando: \"Non importa, il mio pubblico vede solo il mio lato destro\".",
+  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
+  "curiosita": "Lo stato della Florida è più grande dell'Inghilterra!",
   "notizie": [
+    {
+      "titolo": "Così la storica centrale idroelettrica sulle cascate del Niagara sarà salvata dal degrado e dall’abbandono",
+      "link": "https://www.greenme.it/casa-e-giardino/bioedilizia-e-bioarchitettura/cosi-la-storica-centrale-idroelettrica-sulle-cascate-del-niagara-sara-salvata-dal-degrado-e-dallabbandono/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/hotel-da-centrale-idroelettrica.jpg",
+      "data": "02/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Dopo mezzo secolo di abbandono, una storica centrale idroelettrica canadese diventerà un hotel, con museo e terrazze panoramiche accessibili gratuitamente"
+    },
+    {
+      "titolo": "I proprietari di \"Autos for Love\" sono felici di regalare auto ai vicini bisognosi",
+      "link": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "25/11/2026",
+      "categoria": "Mondo",
+      "sommario": "Una volta all'anno, i proprietari di un'autofficina in Texas rimettono a nuovo un'auto donata e poi consegnano le chiavi a un membro della loro comunità in difficoltà. Ma grazie..."
+    },
+    {
+      "titolo": "I fisici intrappolano l'antimateria in una scoperta rivoluzionaria che potrebbe spiegare perché l'universo esiste",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "25/11/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "I positroni sono le controparti di antimateria degli elettroni. I fisici hanno intrappolato un positrone e lo hanno raffreddato a temperature prossime allo zero assoluto. Il positrone è sospeso..."
+    },
+    {
+      "titolo": "Sono stato tratto in salvo con una barca, ma la forte pioggia ha distrutto la mia auto",
+      "link": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "01/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Ryan Nimmo è stato una delle quasi 200 persone che hanno dovuto essere soccorse lunedì pomeriggio, quando il livello dell'acqua è salito a circa 1,8 metri nel Queen's Drive Retail Park a..."
+    },
+    {
+      "titolo": "Clienti e personale tratti in salvo da un centro commerciale allagato",
+      "link": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "01/12/2026",
+      "categoria": "Mondo",
+      "sommario": "I clienti sono dovuti essere tratti in salvo dal Queens Drive Retail Park di Kilmarnock a causa di una grave alluvione."
+    },
+    {
+      "titolo": "Il National Trust lancia un \"radicale\" progetto di ripristino dei fiumi",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "02/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il National Trust sta ripristinando un tratto del fiume Cole nella tenuta di Buscot e Coleshill."
+    },
     {
       "titolo": "Dicembre è il mese più Hygge dell’anno: 8 piccole cose da fare per ritrovare la felicità",
       "link": "https://www.greenme.it/lifestyle/costume-e-societa/hygge-tutto-lanno-i-piccoli-piaceri-da-fare-a-dicembre-per-essere-felici/",
@@ -10,15 +64,6 @@
       "data": "01/12/2026",
       "categoria": "Mondo",
       "sommario": "Benvenuto dicembre, il mese più Hygge che ci sia! Il Natale è alle porte, come l'arrivo dell'inverno. Pronti per questo splendido periodo? Queste sono solo a..."
-    },
-    {
-      "titolo": "Un'organizzazione benefica sostituisce le tasse scolastiche con le noci di cocco, così tutti gli abitanti dell'isola possono permettersi di andare a scuola",
-      "link": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "24/11/2026",
-      "categoria": "Mondo",
-      "sommario": "La palma da cocco viene spesso chiamata l'albero dei 1.000 usi, anche se il \"buono per le tasse scolastiche\" non è di solito uno di questi 1.000. Eppure la Faith Christian Academy..."
     },
     {
       "titolo": "Quasi 200 persone tratte in salvo da un centro commerciale allagato mentre le perturbazioni causate dalla pioggia continuano",
@@ -181,33 +226,6 @@
       "data": "26/11/2026",
       "categoria": "Scienza & Tech",
       "sommario": "Un famoso fossile di 345 milioni di anni si è rivelato essere qualcosa di completamente diverso da ciò che gli scienziati credevano per decenni. L'imaging avanzato a raggi X ha rivelato..."
-    },
-    {
-      "titolo": "Giacca sportiva sostenibile da donna: come sceglierla e quali materiali cercare",
-      "link": "https://www.greenme.it/salute-e-alimentazione/sport-e-fitness/guida-green-giacca-sportiva-donna-da-acquistare-e-capi-sostenibili-per-un-guardaroba-etico/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/giacca-sportiva-donna.jpg",
-      "data": "25/11/2026",
-      "categoria": "Società",
-      "sommario": "Come scegliere una giacca sportiva sostenibile da donna? Dai materiali riciclati alle certificazioni, ecco cosa valutare per riconoscere un capo davvero eco-..."
-    },
-    {
-      "titolo": "I proprietari di \"Autos for Love\" sono felici di regalare auto ai vicini bisognosi",
-      "link": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "25/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Una volta all'anno, i proprietari di un'autofficina in Texas rimettono a nuovo un'auto donata e poi consegnano le chiavi a un membro della loro comunità in difficoltà. Ma grazie a..."
-    },
-    {
-      "titolo": "I fisici intrappolano l'antimateria in una scoperta rivoluzionaria che potrebbe spiegare perché l'universo esiste",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "25/11/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "I positroni sono le controparti di antimateria degli elettroni. I fisici hanno intrappolato un positrone e lo hanno raffreddato a temperature prossime allo zero assoluto. Il positrone è sospeso..."
     }
   ]
 }
