@@ -1,7 +1,43 @@
 {
   "citazione": "Ogni giorno è una nuova opportunità. 🌅",
-  "curiosita": "Lo stato della Florida è più grande dell'Inghilterra!",
+  "curiosita": "La crescita annuale del traffico WWW è del 314.000%",
   "notizie": [
+    {
+      "titolo": "410 ponti di corda per bradipi stanno riconnettendo la chioma della foresta in Costa Rica",
+      "link": "https://www.optimistdaily.com/2026/12/410-rope-bridges-for-sloths-are-reconnecting-costa-ricas-canopy/",
+      "fonte": "Optimist Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "03/12/2026",
+      "categoria": "Mondo",
+      "sommario": "DALLA REDAZIONE DI OPTIMIST DAILY Le telecamere che sorvegliano un campione dei circa 410 ponti di corda per bradipi sulla costa caraibica della Costa Rica hanno registrato più..."
+    },
+    {
+      "titolo": "Gli scienziati potrebbero aver finalmente risolto un mistero vecchio di 50 anni sull'azoto",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "03/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "I ricercatori hanno scoperto prove convincenti che potrebbero risolvere un mistero vecchio di decenni sulla struttura cristallina dell'azoto solido. La scoperta conferma..."
+    },
+    {
+      "titolo": "Gli scienziati di Yale sviluppano un'interfaccia cervello-computer che consente di giocare ai videogiochi con la mente",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "02/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "I ricercatori di Yale hanno sviluppato una tecnologia che consente alle persone di controllare i videogiochi con la mente dopo meno di un'ora di allenamento. La svolta funziona..."
+    },
+    {
+      "titolo": "I modelli di embrioni umani coltivati in laboratorio presentano un problema sorprendente",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "03/12/2026",
+      "categoria": "Mondo",
+      "sommario": "I ricercatori hanno creato una mappa molecolare dettagliata dello sviluppo umano precoce, rivelando sorprendenti differenze tra i modelli di embrioni coltivati in laboratorio e gli embrioni umani reali..."
+    },
     {
       "titolo": "Così la storica centrale idroelettrica sulle cascate del Niagara sarà salvata dal degrado e dall’abbandono",
       "link": "https://www.greenme.it/casa-e-giardino/bioedilizia-e-bioarchitettura/cosi-la-storica-centrale-idroelettrica-sulle-cascate-del-niagara-sara-salvata-dal-degrado-e-dallabbandono/",
@@ -10,24 +46,6 @@
       "data": "02/12/2026",
       "categoria": "Mondo",
       "sommario": "Dopo mezzo secolo di abbandono, una storica centrale idroelettrica canadese diventerà un hotel, con museo e terrazze panoramiche accessibili gratuitamente"
-    },
-    {
-      "titolo": "I proprietari di \"Autos for Love\" sono felici di regalare auto ai vicini bisognosi",
-      "link": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "25/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Una volta all'anno, i proprietari di un'autofficina in Texas rimettono a nuovo un'auto donata e poi consegnano le chiavi a un membro della loro comunità in difficoltà. Ma grazie..."
-    },
-    {
-      "titolo": "I fisici intrappolano l'antimateria in una scoperta rivoluzionaria che potrebbe spiegare perché l'universo esiste",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "25/11/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "I positroni sono le controparti di antimateria degli elettroni. I fisici hanno intrappolato un positrone e lo hanno raffreddato a temperature prossime allo zero assoluto. Il positrone è sospeso..."
     },
     {
       "titolo": "Sono stato tratto in salvo con una barca, ma la forte pioggia ha distrutto la mia auto",
@@ -208,24 +226,6 @@
       "data": "27/11/2026",
       "categoria": "Mondo",
       "sommario": "I mammiferi giganti con le corna comparsi poco dopo l'estinzione dei dinosauri potrebbero aver avuto molte meno differenze fisiche tra maschi e femmine rispetto..."
-    },
-    {
-      "titolo": "Quest'anno, il film perfetto per il Ringraziamento presenta due icone, un'amicizia e una gioia infinita",
-      "link": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "26/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Il Ringraziamento è un momento per riunirsi, rendere grazie e ricordare che la gioia è possibile anche quando la vita è stata dura. Pochi film riescono a cogliere meglio questo spirito..."
-    },
-    {
-      "titolo": "Questo fossile di 345 milioni di anni ha ingannato gli scienziati per decenni",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "26/11/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Un famoso fossile di 345 milioni di anni si è rivelato essere qualcosa di completamente diverso da ciò che gli scienziati credevano per decenni. L'imaging avanzato a raggi X ha rivelato..."
     }
   ]
 }
