@@ -1,7 +1,43 @@
 {
-  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
-  "curiosita": "La crescita annuale del traffico WWW è del 314.000%",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "In Islanda, un Big Mac costa 5,50 $.",
   "notizie": [
+    {
+      "titolo": "Un’aquila reale salvata quando era ancora un pullo torna libera: l’addio di chi l’ha curata per mesi è commovente",
+      "link": "https://www.greenme.it/animali/animali-selvatici/aquila-reale-salvata-pulcino-addio/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Addio-aquila.jpg",
+      "data": "04/12/2026",
+      "categoria": "Salute",
+      "sommario": "Il commovente rilascio in natura davanti agli occhi dei bambini di un'aquila reale salvata quando era ancora un aquilotto dall'organizzazione spagnola AMUS a..."
+    },
+    {
+      "titolo": "In Alto Adige c’è un mercatino di Natale che puoi raggiungere a bordo di un trenino storico del 1907",
+      "link": "https://www.greenme.it/lifestyle/speciale-natale/in-alto-adige-per-visitare-questo-mercatino-di-natale-devi-salire-a-bordo-di-un-trenino-storico-del-1907/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2024/12/trenatale-renon.jpg",
+      "data": "03/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il Mercatino di Natale del Renon, un evento unico in Alto Adige raggiungibile a bordo del trenino storico del 1907. Tra artigianato, sapori locali e attività..."
+    },
+    {
+      "titolo": "Oltre 100 esperti hanno simulato il collasso di una vitale corrente atlantica. Cos’è successo",
+      "link": "https://www.rinnovabili.it/clima-e-ambiente/collasso-dell-amoc-corrente-atlantica/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "03/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il collasso dell'AMOC comporta effetti severi anche nel \"Nord globale\".\nL'articolo Oltre 100 esperti hanno simulato il collasso di una vitale corrente atlant..."
+    },
+    {
+      "titolo": "Gli scienziati trasformano una delle plastiche più difficili da riciclare al mondo in olio lubrificante ad alte prestazioni",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "27/11/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli scienziati della Virginia Tech hanno scoperto come trasformare una delle plastiche più difficili da riciclare al mondo in un prezioso componente per materiali ingegneristici ad alte prestazioni..."
+    },
     {
       "titolo": "410 ponti di corda per bradipi stanno riconnettendo la chioma della foresta in Costa Rica",
       "link": "https://www.optimistdaily.com/2026/12/410-rope-bridges-for-sloths-are-reconnecting-costa-ricas-canopy/",
@@ -181,51 +217,6 @@
       "data": "28/11/2026",
       "categoria": "Mondo",
       "sommario": "Gli astronomi hanno scoperto una galassia straordinariamente primitiva risalente a 13 miliardi di anni fa che potrebbe portare le impronte chimiche delle prime stelle dell'universo..."
-    },
-    {
-      "titolo": "ANCI e GSE rinnovano accordo per la transizione energetica dei Comuni",
-      "link": "https://www.rinnovabili.it/mercato/aziende/transizione-energetica-comuni-rinnovato-accordo-anci-gse/",
-      "fonte": "Rinnovabili.it",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "27/11/2026",
-      "categoria": "Mondo",
-      "sommario": "ANCI e GSE firmano un nuovo protocollo triennale per accompagnare Comuni e Città metropolitane nella transizione energetica, puntando su riqualificazione deg..."
-    },
-    {
-      "titolo": "Spagna segreta: il pittoresco borgo aragonese con più muretti a secco che abitanti",
-      "link": "https://www.greenme.it/viaggi/spagna-segreta-il-pittoresco-borgo-aragonese-con-piu-muretti-a-secco-che-abitanti/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/borgo_aragonese_cover.jpg",
-      "data": "27/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Alla scoperta di La Iglesuela del Cid e della comarca del Maestrazgo, una delle zone più affascinanti e meno battute dell'Aragona"
-    },
-    {
-      "titolo": "Dai rischi per i lupi e i nostri boschi ai cacciatori nei terreni privati: perché il Ddl Sparatutto ci riguarda da vicino",
-      "link": "https://www.greenme.it/animali/dai-rischi-per-i-lupi-e-i-nostri-boschi-ai-cacciatori-nei-terreni-privati-perche-il-ddl-sparatutto-ci-riguarda-tutti/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/10/stop-ue-piombo-caccia-c.jpg",
-      "data": "27/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Dai rischi per i lupi e la biodiversità all'utilizzo degli uccelli come richiami vivi, fino alla sicurezza di chi frequenta i boschi: ecco perché il Ddl Spar..."
-    },
-    {
-      "titolo": "Gli scienziati trasformano una delle plastiche più difficili da riciclare al mondo in olio lubrificante ad alte prestazioni",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "27/11/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli scienziati della Virginia Tech hanno scoperto come trasformare una delle plastiche più difficili da riciclare al mondo in un prezioso componente per materiali ingegneristici ad alte prestazioni..."
-    },
-    {
-      "titolo": "Questi bizzarri mammiferi preistorici potrebbero essere stati fraintesi per 150 anni",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "27/11/2026",
-      "categoria": "Mondo",
-      "sommario": "I mammiferi giganti con le corna comparsi poco dopo l'estinzione dei dinosauri potrebbero aver avuto molte meno differenze fisiche tra maschi e femmine rispetto..."
     }
   ]
 }
