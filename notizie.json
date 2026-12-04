@@ -1,7 +1,34 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "In Islanda, un Big Mac costa 5,50 $.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "In Svezia c'è un hotel costruito interamente di ghiaccio; viene ricostruito ogni anno.",
   "notizie": [
+    {
+      "titolo": "Così un gufo reale è riuscito a fermare la costruzione di un data center per l’IA da 2,4 miliardi in Norvegia",
+      "link": "https://www.greenme.it/ambiente/natura/cosi-un-gufo-reale-e-riuscito-a-fermare-la-costruzione-di-un-data-center-per-lia-da-24-miliardi-in-norvegia/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Bubo-Bubo-gufo-reale.jpg",
+      "data": "04/12/2026",
+      "categoria": "Mondo",
+      "sommario": "In Norvegia i ricorsi di cittadini e ambientalisti fermano un progetto miliardario per l'intelligenza artificiale, tra biodiversità e consumi energetici"
+    },
+    {
+      "titolo": "Il 2027 sarà l’Anno internazionale del turismo sostenibile e resiliente: ma siamo sicuri che basti un’etichetta Onu per cambiare rotta?",
+      "link": "https://www.greenme.it/viaggi/il-2027-sara-lanno-internazionale-del-turismo-sostenibile-e-resiliente-ma-siamo-sicuri-che-basti-unetichetta-onu-per-cambiare-rotta/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/anno-internazionale-turismo_cover.jpg",
+      "data": "04/12/2026",
+      "categoria": "Società",
+      "sommario": "Da Tashkent arriva il via libera ufficiale al calendario verso il 2027 proclamato dalle Nazioni Unite. Tra conferenze globali, buoni propositi e una contradd..."
+    },
+    {
+      "titolo": "Due persone e un cane sono stati tratti in salvo dalle acque in piena che scorrevano veloci in Arizona",
+      "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "04/12/2026",
+      "categoria": "Animali",
+      "sommario": "Il video mostra i vigili del fuoco che estendono una scala sopra le acque in piena mentre gli occupanti del veicolo fuggono attraverso il tettuccio apribile."
+    },
     {
       "titolo": "Un’aquila reale salvata quando era ancora un pullo torna libera: l’addio di chi l’ha curata per mesi è commovente",
       "link": "https://www.greenme.it/animali/animali-selvatici/aquila-reale-salvata-pulcino-addio/",
@@ -28,15 +55,6 @@
       "data": "03/12/2026",
       "categoria": "Mondo",
       "sommario": "Il collasso dell'AMOC comporta effetti severi anche nel \"Nord globale\".\nL'articolo Oltre 100 esperti hanno simulato il collasso di una vitale corrente atlant..."
-    },
-    {
-      "titolo": "Gli scienziati trasformano una delle plastiche più difficili da riciclare al mondo in olio lubrificante ad alte prestazioni",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "27/11/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli scienziati della Virginia Tech hanno scoperto come trasformare una delle plastiche più difficili da riciclare al mondo in un prezioso componente per materiali ingegneristici ad alte prestazioni..."
     },
     {
       "titolo": "410 ponti di corda per bradipi stanno riconnettendo la chioma della foresta in Costa Rica",
