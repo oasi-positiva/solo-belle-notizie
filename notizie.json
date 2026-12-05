@@ -1,7 +1,16 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "In un test condotto da scienziati canadesi, utilizzando diversi generi musicali, è stato stabilito che le galline depongono più uova quando viene suonata musica pop.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "I macachi giapponesi fanno le palle di neve solo per il gusto di giocarci.",
   "notizie": [
+    {
+      "titolo": "Un'organizzazione benefica per la fauna selvatica lancia una campagna a favore degli uccelli in inverno",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "05/12/2026",
+      "categoria": "Animali",
+      "sommario": "Il Cornwall Wildlife Trust si propone di raccogliere 20.000 sterline per contribuire al ripristino degli habitat."
+    },
     {
       "titolo": "Gli scienziati scoprono una regola nascosta della chimica che potrebbe rendere le celle a combustibile meno costose",
       "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
