@@ -1,7 +1,25 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "I macachi giapponesi fanno le palle di neve solo per il gusto di giocarci.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "Nella tavoletta di cioccolato media sono fuse 8 zampe di insetti.",
   "notizie": [
+    {
+      "titolo": "Una specie umana estinta è sopravvissuta dove gli scienziati pensavano che non potesse farlo",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "04/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Antichi denti fossili rivelano che l'Homo erectus sopravviveva nelle fitte foreste pluviali tropicali centinaia di migliaia di anni fa, mettendo in discussione ipotesi di lunga data..."
+    },
+    {
+      "titolo": "Gli scettici finalmente decifrano il codice segreto di un lucchetto di un relitto di 400 anni fa",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "05/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati hanno utilizzato una tecnologia avanzata di scansione TC per decifrare il codice segreto di quattro lettere di una serratura a combinazione recuperata da un relitto navale risalente a oltre 400 anni fa..."
+    },
     {
       "titolo": "Un'organizzazione benefica per la fauna selvatica lancia una campagna a favore degli uccelli in inverno",
       "link": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
