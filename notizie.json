@@ -1,7 +1,16 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Sapevi che le mucche hanno migliori amiche e si rilassano quando sono vicine?",
+  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
+  "curiosita": "Il muso di un leone è come un'impronta digitale: non esistono due leoni con lo stesso motivo di baffi.",
   "notizie": [
+    {
+      "titolo": "Una svolta nella fusione nucleare potrebbe contribuire a liberare la potenza del Sole sulla Terra",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "05/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati dell'EPFL hanno sviluppato una nuova teoria che potrebbe contribuire a superare una delle maggiori sfide della fusione nucleare: mantenere stabile il plasma surriscaldato..."
+    },
     {
       "titolo": "I bambini di Neanderthal crescevano molto più in fretta dei nostri: l’incredibile scoperta in un fossile di 50mila anni fa",
       "link": "https://www.greenme.it/scienza-e-tecnologia/archeologia/i-bambini-di-neanderthal-crescevano-molto-piu-in-fretta-dei-nostri-lincredibile-scoperta-in-un-fossile-di-50mila-anni-fa/",
