@@ -1,7 +1,16 @@
 {
   "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Nella tavoletta di cioccolato media sono fuse 8 zampe di insetti.",
+  "curiosita": "Sapevi che le mucche hanno migliori amiche e si rilassano quando sono vicine?",
   "notizie": [
+    {
+      "titolo": "I bambini di Neanderthal crescevano molto più in fretta dei nostri: l’incredibile scoperta in un fossile di 50mila anni fa",
+      "link": "https://www.greenme.it/scienza-e-tecnologia/archeologia/i-bambini-di-neanderthal-crescevano-molto-piu-in-fretta-dei-nostri-lincredibile-scoperta-in-un-fossile-di-50mila-anni-fa/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/04/Neanderthal.jpg",
+      "data": "05/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "A sei mesi aveva denti da lattante e ossa da bimbo molto più grande: dentro Amud 7 affiora il primo scarto netto tra età dentale e crescita del corpo"
+    },
     {
       "titolo": "Una specie umana estinta è sopravvissuta dove gli scienziati pensavano che non potesse farlo",
       "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
@@ -217,15 +226,6 @@
       "data": "30/11/2026",
       "categoria": "Mondo",
       "sommario": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments al..."
-    },
-    {
-      "titolo": "Siamo stati a Modena alla scoperta delle location della serie tv “La famiglia Panini” (e del segreto della misteriosa Bonissima)",
-      "link": "https://www.greenme.it/viaggi/italia/modenae-location-serie-tv-famiglia-panini/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Modena-2-Duomo-copertina.jpg",
-      "data": "29/11/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Alla scoperta di Modena e dei set della serie tv Rai “La famiglia Panini”: il nostro itinerario tra i tesori della città come Piazza Grande, il Duomo, l'edic..."
     }
   ]
 }
