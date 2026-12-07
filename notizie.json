@@ -1,15 +1,51 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "È illegale cacciare i cammelli nello stato dell'Arizona.",
+  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
+  "curiosita": "La bibita al gusto di agrumi 7-UP fu creata nel 1929; il numero \"7\" fu scelto in riferimento ai contenitori originali da 7 once e \"UP\" per indicare la direzione delle bollicine.",
   "notizie": [
     {
-      "titolo": "600 anni di ricerche sulla felicità collettiva indicano un segreto sorprendentemente semplice",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "30/11/2026",
+      "titolo": "Collant smagliati? In Spagna riparte una fabbrica di nylon che punterà sul riciclo dei tessuti con gli enzimi",
+      "link": "https://www.greenme.it/esg/economia-circolare/collant-smagliati-in-spagna-riparte-una-fabbrica-di-nylon-che-puntera-sul-riciclo-dei-tessuti-con-gli-enzimi/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/azienda-riciclo-nylon.jpg",
+      "data": "07/12/2026",
+      "categoria": "Società",
+      "sommario": "Una fabbrica spagnola punta a recuperare il nylon con gli enzimi: come riciclare e riutilizzare i nostri vecchi capi sintetici"
+    },
+    {
+      "titolo": "La rinascita record delle megattere in Brasile: da 3.400 a circa 35.000 esemplari (grazie allo stop alla caccia)",
+      "link": "https://www.greenme.it/animali/rinascita-megattere-brasile/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Rinascita-megattere-Brasile.jpg",
+      "data": "07/12/2026",
       "categoria": "Mondo",
-      "sommario": "Attingendo a 600 anni di ricerca collettiva, i principali scienziati della felicità hanno identificato le solide relazioni personali come uno degli ingredienti più potenti..."
+      "sommario": "Dalle 3.400 megattere del 2002 a circa 35.000 esemplari al largo del Brasile: il ritorno record nell'arcipelago di Abrolhos grazie alla moratoria del 1986, m..."
+    },
+    {
+      "titolo": "Agricoltura UE: cresce il ruolo delle rinnovabili nelle aziende, ma le emissioni restano alte",
+      "link": "https://www.rinnovabili.it/agrifood/agricoltura/agricoltura-sostenibile-ue-rinnovabili-emissioni-aziende-agricole/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "07/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Le aziende agricole europee stanno aumentando il proprio contributo alla produzione di energia rinnovabile, soprattutto attraverso gli impianti solari. Nel 2..."
+    },
+    {
+      "titolo": "Le lontre tornano nei fiumi gallesi dopo 50 anni",
+      "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "07/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Secondo un'agenzia per l'ambiente, la ripresa è favorita dalle tutele legali, dalla riduzione dell'inquinamento e da una maggiore conservazione."
+    },
+    {
+      "titolo": "Le lontre fanno un ritorno \"straordinario\" nei fiumi dopo 50 anni",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "07/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Secondo un ente ambientale, la ripresa è favorita dalle tutele legali, dalla riduzione dell'inquinamento e da una maggiore conservazione."
     },
     {
       "titolo": "Una svolta nella fusione nucleare potrebbe contribuire a liberare la potenza del Sole sulla Terra",
