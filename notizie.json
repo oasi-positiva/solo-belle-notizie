@@ -1,7 +1,16 @@
 {
   "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Gli Steely Dan hanno preso il loro nome da un dispositivo sessuale descritto nel libro \"Il pasto nudo\".",
+  "curiosita": "È illegale cacciare i cammelli nello stato dell'Arizona.",
   "notizie": [
+    {
+      "titolo": "600 anni di ricerche sulla felicità collettiva indicano un segreto sorprendentemente semplice",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "30/11/2026",
+      "categoria": "Mondo",
+      "sommario": "Attingendo a 600 anni di ricerca collettiva, i principali scienziati della felicità hanno identificato le solide relazioni personali come uno degli ingredienti più potenti..."
+    },
     {
       "titolo": "Una svolta nella fusione nucleare potrebbe contribuire a liberare la potenza del Sole sulla Terra",
       "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
@@ -208,33 +217,6 @@
       "data": "01/12/2026",
       "categoria": "Mondo",
       "sommario": "Le strade e le ferrovie rimangono interrotte in alcune zone della Scozia dopo una giornata di piogge torrenziali e alluvioni."
-    },
-    {
-      "titolo": "600 anni di ricerche sulla felicità collettiva indicano un segreto sorprendentemente semplice",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "30/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Sulla base di 600 anni di ricerca collettiva, i principali studiosi della felicità hanno individuato nelle solide relazioni personali uno degli ingredienti più potenti..."
-    },
-    {
-      "titolo": "I responsabili di Nature vogliono \"eliminare gli ostacoli\" per chi cerca lavoro",
-      "link": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "30/11/2026",
-      "categoria": "Mondo",
-      "sommario": "Decine di giovani riceveranno aiuto per acquisire competenze in ruoli legati al clima e alla conservazione."
-    },
-    {
-      "titolo": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "30/11/2026",
-      "categoria": "Mondo",
-      "sommario": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments al..."
     }
   ]
 }
