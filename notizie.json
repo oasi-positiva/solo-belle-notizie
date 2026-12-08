@@ -1,7 +1,61 @@
 {
-  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Telly Savalas e Louis Armstrong sono morti nel giorno del loro compleanno.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "Durante la scena della corsa delle bighe in \"Ben Hur\", si può scorgere in lontananza una piccola auto rossa.",
   "notizie": [
+    {
+      "titolo": "Ora ti puoi sposare tra i megaliti di Stonehenge: il sito archeologico apre ai matrimoni civili. Quanto costerà?",
+      "link": "https://www.greenme.it/lifestyle/costume-e-societa/ora-ti-puoi-sposare-tra-i-megaliti-di-stonehenge-il-sito-archeologico-apre-ai-matrimoni-civili-quanto-costera/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/matrimonio-a-Stonehenge.jpg",
+      "data": "08/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Stonehenge apre ai matrimoni civili dal 2027: quattro date disponibili, cerimonie al tramonto e ricavi destinati alla tutela del patrimonio"
+    },
+    {
+      "titolo": "Siamo andati alla scoperta di Bellagio, la perla del Lago di Como con le sue scalinate storiche che regalano scorci che tutto il mondo ci invidia",
+      "link": "https://www.greenme.it/viaggi/italia/bellagio-perla-lago-di-como/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Bellagio-1-lago-copertina.jpg",
+      "data": "08/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Siamo stati a Bellagio, la perla del Lago di Como. Dalle magnifiche ville alle scalinate storiche come Salita Serbelloni fino a Piazza Mazzini e alle torri m..."
+    },
+    {
+      "titolo": "Non solo castelli e mercatini di Natale: perché dovresti visitare Cracovia, appena premiata per il turismo sostenibile",
+      "link": "https://www.greenme.it/viaggi/europa/non-solo-castelli-e-mercatini-di-natale-perche-dovresti-visitare-cracovia-appena-premiata-per-il-turismo-sostenibile/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/04/cracovia.jpg",
+      "data": "08/12/2026",
+      "categoria": "Società",
+      "sommario": "Cracovia è la prima città polacca premiata da Green Destinations. Scopri i suoi parchi, i luoghi meno turistici e come visitarla in modo sostenibile."
+    },
+    {
+      "titolo": "Una proteina estratta dall’iguana è capace di fermare Dengue, Febbre Gialla e West Nile (ma la ricerca è appena iniziata)",
+      "link": "https://www.greenme.it/salute-e-alimentazione/salute/iguana-dengue-febbre-gialla-west-nile-virus/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/iguana_proteina-dengue-c.jpg",
+      "data": "08/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "L’iguana potrebbe proteggere l’uomo da dengue, febbre gialla e West Nile: una proteina estratta dal suo sistema immunitario, infatti, è in grado di ridurre f..."
+    },
+    {
+      "titolo": "Il tuo cervello ha un filtro nascosto che aiuta a decidere quali ricordi conservare",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "08/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati hanno scoperto che l'amigdala funge da potente filtro della memoria, aiutando il cervello a decidere quali esperienze conservare e quali dimenticare."
+    },
+    {
+      "titolo": "Il Sole contiene il 55% di argento in più di quanto pensassimo, risolvendo un mistero cosmico",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "08/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il Sole è sorprendentemente ricco di argento, contenendone il 55% in più rispetto a quanto precedentemente stimato dagli scienziati. La scoperta risolve un enigma cosmico vecchio di decenni e potrebbe..."
+    },
     {
       "titolo": "La seconda vita dei nostri vestiti può costare un braccio o una gamba a chi li ricicla nelle fabbriche in India",
       "link": "https://www.greenme.it/lifestyle/moda/la-seconda-vita-dei-nostri-vestiti-puo-costare-un-braccio-o-una-gamba-a-chi-li-ricicla-nelle-fabbriche-in-india/",
