@@ -1,7 +1,25 @@
 {
   "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "La bibita al gusto di agrumi 7-UP fu creata nel 1929; il numero \"7\" fu scelto in riferimento ai contenitori originali da 7 once e \"UP\" per indicare la direzione delle bollicine.",
+  "curiosita": "Telly Savalas e Louis Armstrong sono morti nel giorno del loro compleanno.",
   "notizie": [
+    {
+      "titolo": "La seconda vita dei nostri vestiti può costare un braccio o una gamba a chi li ricicla nelle fabbriche in India",
+      "link": "https://www.greenme.it/lifestyle/moda/la-seconda-vita-dei-nostri-vestiti-puo-costare-un-braccio-o-una-gamba-a-chi-li-ricicla-nelle-fabbriche-in-india/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/tessile_india.jpeg",
+      "data": "07/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Ogni anno, nella città indiana di Panipat, vengono lavorate oltre un milione di tonnellate di abiti usati provenienti da tutto il mondo. Ma dietro il busines..."
+    },
+    {
+      "titolo": "Le ostriche stanno tornando dopo l'estinzione dalle Highlands scozzesi di oltre 100 anni fa",
+      "link": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "07/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Uno dei primi progetti di ripristino delle ostriche autoctone in Europa ha riportato questi splendidi bivalvi nei mari costieri delle Highlands scozzesi. Descritto..."
+    },
     {
       "titolo": "Collant smagliati? In Spagna riparte una fabbrica di nylon che punterà sul riciclo dei tessuti con gli enzimi",
       "link": "https://www.greenme.it/esg/economia-circolare/collant-smagliati-in-spagna-riparte-una-fabbrica-di-nylon-che-puntera-sul-riciclo-dei-tessuti-con-gli-enzimi/",
@@ -210,24 +228,6 @@
       "sommario": "Dopo mezzo secolo di abbandono, una storica centrale idroelettrica canadese diventerà un hotel, con museo e terrazze panoramiche accessibili gratuitamente"
     },
     {
-      "titolo": "Sono stato tratto in salvo con una barca, ma la forte pioggia ha distrutto la mia auto",
-      "link": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "01/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Ryan Nimmo è stato una delle quasi 200 persone che hanno dovuto essere soccorse lunedì pomeriggio, quando il livello dell'acqua è salito a circa 1,8 metri nel Queen's Drive Retail Park a..."
-    },
-    {
-      "titolo": "Clienti e personale tratti in salvo da un centro commerciale allagato",
-      "link": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "01/12/2026",
-      "categoria": "Mondo",
-      "sommario": "I clienti sono dovuti essere tratti in salvo dal Queens Drive Retail Park di Kilmarnock a causa di una grave alluvione."
-    },
-    {
       "titolo": "Il National Trust lancia un \"radicale\" progetto di ripristino dei fiumi",
       "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
       "fonte": "BBC Science",
@@ -235,24 +235,6 @@
       "data": "02/12/2026",
       "categoria": "Mondo",
       "sommario": "Il National Trust sta ripristinando un tratto del fiume Cole nella tenuta di Buscot e Coleshill."
-    },
-    {
-      "titolo": "Dicembre è il mese più Hygge dell’anno: 8 piccole cose da fare per ritrovare la felicità",
-      "link": "https://www.greenme.it/lifestyle/costume-e-societa/hygge-tutto-lanno-i-piccoli-piaceri-da-fare-a-dicembre-per-essere-felici/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2022/12/hygge-dicembre.jpg",
-      "data": "01/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Benvenuto dicembre, il mese più Hygge che ci sia! Il Natale è alle porte, come l'arrivo dell'inverno. Pronti per questo splendido periodo? Queste sono solo a..."
-    },
-    {
-      "titolo": "Quasi 200 persone tratte in salvo da un centro commerciale allagato mentre le perturbazioni causate dalla pioggia continuano",
-      "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "01/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Le strade e le ferrovie rimangono interrotte in alcune zone della Scozia dopo una giornata di piogge torrenziali e alluvioni."
     }
   ]
 }
