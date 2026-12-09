@@ -1,7 +1,16 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Durante la scena della corsa delle bighe in \"Ben Hur\", si può scorgere in lontananza una piccola auto rossa.",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "Il meteorologo Willard Scott è stato il primo Ronald McDonald originale.",
   "notizie": [
+    {
+      "titolo": "Gli scienziati di Yale sviluppano un'interfaccia cervello-computer che consente di giocare ai videogiochi con la mente",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "02/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "I ricercatori di Yale hanno sviluppato una tecnologia che consente alle persone di controllare i videogiochi con la mente in meno di un'ora di allenamento. La svolta funziona..."
+    },
     {
       "titolo": "Ora ti puoi sposare tra i megaliti di Stonehenge: il sito archeologico apre ai matrimoni civili. Quanto costerà?",
       "link": "https://www.greenme.it/lifestyle/costume-e-societa/ora-ti-puoi-sposare-tra-i-megaliti-di-stonehenge-il-sito-archeologico-apre-ai-matrimoni-civili-quanto-costera/",
@@ -255,15 +264,6 @@
       "sommario": "I ricercatori hanno scoperto prove convincenti che potrebbero risolvere un mistero vecchio di decenni sulla struttura cristallina dell'azoto solido. La scoperta conferma..."
     },
     {
-      "titolo": "Gli scienziati di Yale sviluppano un'interfaccia cervello-computer che consente di giocare ai videogiochi con la mente",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "02/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "I ricercatori di Yale hanno sviluppato una tecnologia che consente alle persone di controllare i videogiochi con la mente dopo meno di un'ora di allenamento. La svolta funziona..."
-    },
-    {
       "titolo": "I modelli di embrioni umani coltivati in laboratorio presentano un problema sorprendente",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
       "fonte": "Science Daily",
@@ -271,24 +271,6 @@
       "data": "03/12/2026",
       "categoria": "Mondo",
       "sommario": "I ricercatori hanno creato una mappa molecolare dettagliata dello sviluppo umano precoce, rivelando sorprendenti differenze tra i modelli di embrioni coltivati in laboratorio e gli embrioni umani reali..."
-    },
-    {
-      "titolo": "Così la storica centrale idroelettrica sulle cascate del Niagara sarà salvata dal degrado e dall’abbandono",
-      "link": "https://www.greenme.it/casa-e-giardino/bioedilizia-e-bioarchitettura/cosi-la-storica-centrale-idroelettrica-sulle-cascate-del-niagara-sara-salvata-dal-degrado-e-dallabbandono/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/hotel-da-centrale-idroelettrica.jpg",
-      "data": "02/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Dopo mezzo secolo di abbandono, una storica centrale idroelettrica canadese diventerà un hotel, con museo e terrazze panoramiche accessibili gratuitamente"
-    },
-    {
-      "titolo": "Il National Trust lancia un \"radicale\" progetto di ripristino dei fiumi",
-      "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "02/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il National Trust sta ripristinando un tratto del fiume Cole nella tenuta di Buscot e Coleshill."
     }
   ]
 }
