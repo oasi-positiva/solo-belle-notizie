@@ -1,15 +1,33 @@
 {
   "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "Il meteorologo Willard Scott è stato il primo Ronald McDonald originale.",
+  "curiosita": "In California è illegale mangiare arance mentre si fa il bagno.",
   "notizie": [
     {
-      "titolo": "Gli scienziati di Yale sviluppano un'interfaccia cervello-computer che consente di giocare ai videogiochi con la mente",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "titolo": "Dalla pastiera alle olive in salamoia: le 10 ricette di tendenza su Google nel 2026 (e al primo posto ce n’è una fra le più antiche al mondo)",
+      "link": "https://www.greenme.it/lifestyle/dalla-pastiera-alle-olive-in-salamoia-le-10-ricette-di-tendenza-su-google-nel-2026-e-al-primo-posto-ce-ne-una-fra-le-piu-antiche-al-mondo/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/olive-salamoia.jpg",
+      "data": "09/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Le 10 ricette di tendenza del 2026 secondo Google raccontano il nostro amore per il pane, i dolci tradizionali e le conserve fatte in casa"
+    },
+    {
+      "titolo": "Gli scienziati potrebbero aver finalmente risolto un mistero vecchio di 50 anni sull'azoto",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
       "fonte": "Science Daily",
       "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "categoria": "Scienza & Tech",
-      "sommario": "I ricercatori di Yale hanno sviluppato una tecnologia che consente alle persone di controllare i videogiochi con la mente in meno di un'ora di allenamento. La svolta funziona..."
+      "sommario": "I ricercatori hanno scoperto prove convincenti che potrebbero risolvere un mistero vecchio di decenni sulla struttura cristallina dell'azoto solido. La scoperta supporta..."
+    },
+    {
+      "titolo": "I modelli di embrioni umani coltivati in laboratorio presentano un problema sorprendente",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "03/12/2026",
+      "categoria": "Mondo",
+      "sommario": "I ricercatori hanno creato una mappa molecolare dettagliata dello sviluppo umano precoce, rivelando sorprendenti differenze tra i modelli di embrioni coltivati in laboratorio e gli embrioni umani reali..."
     },
     {
       "titolo": "Ora ti puoi sposare tra i megaliti di Stonehenge: il sito archeologico apre ai matrimoni civili. Quanto costerà?",
@@ -226,51 +244,6 @@
       "data": "04/12/2026",
       "categoria": "Salute",
       "sommario": "Il commovente rilascio in natura davanti agli occhi dei bambini di un'aquila reale salvata quando era ancora un aquilotto dall'organizzazione spagnola AMUS a..."
-    },
-    {
-      "titolo": "In Alto Adige c’è un mercatino di Natale che puoi raggiungere a bordo di un trenino storico del 1907",
-      "link": "https://www.greenme.it/lifestyle/speciale-natale/in-alto-adige-per-visitare-questo-mercatino-di-natale-devi-salire-a-bordo-di-un-trenino-storico-del-1907/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2024/12/trenatale-renon.jpg",
-      "data": "03/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il Mercatino di Natale del Renon, un evento unico in Alto Adige raggiungibile a bordo del trenino storico del 1907. Tra artigianato, sapori locali e attività..."
-    },
-    {
-      "titolo": "Oltre 100 esperti hanno simulato il collasso di una vitale corrente atlantica. Cos’è successo",
-      "link": "https://www.rinnovabili.it/clima-e-ambiente/collasso-dell-amoc-corrente-atlantica/",
-      "fonte": "Rinnovabili.it",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "03/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il collasso dell'AMOC comporta effetti severi anche nel \"Nord globale\".\nL'articolo Oltre 100 esperti hanno simulato il collasso di una vitale corrente atlant..."
-    },
-    {
-      "titolo": "410 ponti di corda per bradipi stanno riconnettendo la chioma della foresta in Costa Rica",
-      "link": "https://www.optimistdaily.com/2026/12/410-rope-bridges-for-sloths-are-reconnecting-costa-ricas-canopy/",
-      "fonte": "Optimist Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "03/12/2026",
-      "categoria": "Mondo",
-      "sommario": "DALLA REDAZIONE DI OPTIMIST DAILY Le telecamere che sorvegliano un campione dei circa 410 ponti di corda per bradipi sulla costa caraibica della Costa Rica hanno registrato più..."
-    },
-    {
-      "titolo": "Gli scienziati potrebbero aver finalmente risolto un mistero vecchio di 50 anni sull'azoto",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "03/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "I ricercatori hanno scoperto prove convincenti che potrebbero risolvere un mistero vecchio di decenni sulla struttura cristallina dell'azoto solido. La scoperta conferma..."
-    },
-    {
-      "titolo": "I modelli di embrioni umani coltivati in laboratorio presentano un problema sorprendente",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "03/12/2026",
-      "categoria": "Mondo",
-      "sommario": "I ricercatori hanno creato una mappa molecolare dettagliata dello sviluppo umano precoce, rivelando sorprendenti differenze tra i modelli di embrioni coltivati in laboratorio e gli embrioni umani reali..."
     }
   ]
 }
