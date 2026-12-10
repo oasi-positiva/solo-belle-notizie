@@ -1,7 +1,43 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "In California è illegale mangiare arance mentre si fa il bagno.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "\"Dreamt\" è l'unica parola inglese che termina con le lettere \"MT\".",
   "notizie": [
+    {
+      "titolo": "Rischia di perdere la vista per aver spostato i coralli del suo acquario a causa di una potente tossina: cos’è successo",
+      "link": "https://www.greenme.it/salute-e-alimentazione/salute/rischia-di-perdere-la-vista-per-aver-spostato-i-coralli-del-suo-acquario-a-causa-di-una-potente-tossina-cose-successo/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/acquario.jpg",
+      "data": "10/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Un cinquantenne romano è stato sottoposto a diversi interventi chirurgici dopo essere entrato in contatto con la palitossina, una potente tossina associata a..."
+    },
+    {
+      "titolo": "Prezzi zonali dell’elettricità, gas, stoccaggi e mercati a termine: cosa è successo la scorsa settimana?",
+      "link": "https://www.rinnovabili.it/mercato/premium/prezzi-zonali-gas-stoccaggi-mercat-termine/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "10/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Al via il nuovo report settimanale di Rinnovabili: Ogni lunedì un punto dettagliato su prezzi zonali dell’elettricità, gas, stoccaggi e contratti a termine p..."
+    },
+    {
+      "titolo": "Un superfood molto diffuso potrebbe aiutare a combattere la carenza di vitamina B12",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "10/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Manipolando le condizioni di illuminazione, gli scienziati hanno trasformato la spirulina in una fonte sostenibile di vitamina B12 biologicamente attiva, che può competere con la carne bovina. La..."
+    },
+    {
+      "titolo": "Un sottomarino robotico fa una scoperta vulcanica da record nella fossa oceanica più profonda della Terra",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "10/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Una spedizione nella Fossa delle Marianne ha portato alla luce prove delle più profonde eruzioni vulcaniche sottomarine esplosive mai registrate. Gli scienziati hanno scoperto vulcani..."
+    },
     {
       "titolo": "Dalla pastiera alle olive in salamoia: le 10 ricette di tendenza su Google nel 2026 (e al primo posto ce n’è una fra le più antiche al mondo)",
       "link": "https://www.greenme.it/lifestyle/dalla-pastiera-alle-olive-in-salamoia-le-10-ricette-di-tendenza-su-google-nel-2026-e-al-primo-posto-ce-ne-una-fra-le-piu-antiche-al-mondo/",
@@ -10,24 +46,6 @@
       "data": "09/12/2026",
       "categoria": "Mondo",
       "sommario": "Le 10 ricette di tendenza del 2026 secondo Google raccontano il nostro amore per il pane, i dolci tradizionali e le conserve fatte in casa"
-    },
-    {
-      "titolo": "Gli scienziati potrebbero aver finalmente risolto un mistero vecchio di 50 anni sull'azoto",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "03/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "I ricercatori hanno scoperto prove convincenti che potrebbero risolvere un mistero vecchio di decenni sulla struttura cristallina dell'azoto solido. La scoperta supporta..."
-    },
-    {
-      "titolo": "I modelli di embrioni umani coltivati in laboratorio presentano un problema sorprendente",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "03/12/2026",
-      "categoria": "Mondo",
-      "sommario": "I ricercatori hanno creato una mappa molecolare dettagliata dello sviluppo umano precoce, rivelando sorprendenti differenze tra i modelli di embrioni coltivati in laboratorio e gli embrioni umani reali..."
     },
     {
       "titolo": "Ora ti puoi sposare tra i megaliti di Stonehenge: il sito archeologico apre ai matrimoni civili. Quanto costerà?",
