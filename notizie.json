@@ -1,7 +1,61 @@
 {
   "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "\"Dreamt\" è l'unica parola inglese che termina con le lettere \"MT\".",
+  "curiosita": "I macachi giapponesi fanno le palle di neve solo per il gusto di giocarci.",
   "notizie": [
+    {
+      "titolo": "Temu e Shein come i negozi fisici: l’Ue vuole imporre le stesse regole di sicurezza per chi compra online",
+      "link": "https://www.greenme.it/lifestyle/sai-cosa-compri/temu-e-shein-come-i-negozi-fisici-lue-vuole-imporre-le-stesse-regole-di-sicurezza-per-chi-compra-online/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/07/passaporto-digitale-prodotti-UE.jpg",
+      "data": "11/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Stesse regole per chi vende online e per chi vende nei negozi fisici, più controlli sui prodotti che arrivano da Paesi extra Ue, passaporto digitale e maggio..."
+    },
+    {
+      "titolo": "La startup italiana che trasforma gli scarti dei cereali in piatti commestibili",
+      "link": "https://www.greenme.it/esg/economia-circolare/la-startup-italiana-che-trasforma-gli-scarti-dei-cereali-in-piatti-commestibili/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Bonfitaly.jpg",
+      "data": "11/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Dalla crusca dei cereali nascono piatti e vaschette commestibili, compostabili e senza plastica: l'innovazione di Bonfitaly premiata per l'economia circolare"
+    },
+    {
+      "titolo": "Un ospedale di Atlanta diventa il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti in un solo anno",
+      "link": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "09/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il Centro Trapianti dell'Ospedale dell'Università Emory è diventato il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti di organi riusciti in un solo anno. Con il sorriso..."
+    },
+    {
+      "titolo": "Una specie umana estinta è sopravvissuta dove gli scienziati pensavano che non potesse farlo",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "04/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Antichi denti fossili rivelano che l'Homo erectus sopravvisse nelle fitte foreste pluviali tropicali centinaia di migliaia di anni fa, mettendo in discussione ipotesi di lunga data..."
+    },
+    {
+      "titolo": "Gli scienziati scoprono una regola nascosta della chimica che potrebbe rendere le celle a combustibile meno costose",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "04/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli scienziati hanno scoperto un principio chimico nascosto che spiega perché le coppie di atomi possono superare le prestazioni dei singoli atomi nelle reazioni critiche di conversione energetica..."
+    },
+    {
+      "titolo": "Uno degli insetti più grandi del mondo sta facendo un incredibile ritorno",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "04/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Dopo essere stato portato sull'orlo dell'estinzione, uno degli insetti più pesanti del mondo sta registrando una notevole ripresa in Nuova Zelanda. Gli ambientalisti hanno rilasciato..."
+    },
     {
       "titolo": "Rischia di perdere la vista per aver spostato i coralli del suo acquario a causa di una potente tossina: cos’è successo",
       "link": "https://www.greenme.it/salute-e-alimentazione/salute/rischia-di-perdere-la-vista-per-aver-spostato-i-coralli-del-suo-acquario-a-causa-di-una-potente-tossina-cose-successo/",
@@ -183,15 +237,6 @@
       "sommario": "A sei mesi aveva denti da lattante e ossa da bimbo molto più grande: dentro Amud 7 affiora il primo scarto netto tra età dentale e crescita del corpo"
     },
     {
-      "titolo": "Una specie umana estinta è sopravvissuta dove gli scienziati pensavano che non potesse farlo",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "04/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Antichi denti fossili rivelano che l'Homo erectus sopravviveva nelle fitte foreste pluviali tropicali centinaia di migliaia di anni fa, mettendo in discussione ipotesi di lunga data..."
-    },
-    {
       "titolo": "Gli scettici finalmente decifrano il codice segreto di un lucchetto di un relitto di 400 anni fa",
       "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
       "fonte": "Science Daily",
@@ -208,60 +253,6 @@
       "data": "05/12/2026",
       "categoria": "Animali",
       "sommario": "Il Cornwall Wildlife Trust si propone di raccogliere 20.000 sterline per contribuire al ripristino degli habitat."
-    },
-    {
-      "titolo": "Gli scienziati scoprono una regola nascosta della chimica che potrebbe rendere le celle a combustibile meno costose",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "04/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli scienziati hanno scoperto un principio chimico nascosto che spiega perché le coppie di atomi possono superare le prestazioni dei singoli atomi nelle reazioni critiche di conversione energetica..."
-    },
-    {
-      "titolo": "Uno degli insetti più grandi del mondo sta facendo un incredibile ritorno",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "04/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Dopo essere stato portato sull'orlo dell'estinzione, uno degli insetti più pesanti del mondo sta vivendo una notevole ripresa in Nuova Zelanda. Gli ambientalisti hanno rilasciato..."
-    },
-    {
-      "titolo": "Così un gufo reale è riuscito a fermare la costruzione di un data center per l’IA da 2,4 miliardi in Norvegia",
-      "link": "https://www.greenme.it/ambiente/natura/cosi-un-gufo-reale-e-riuscito-a-fermare-la-costruzione-di-un-data-center-per-lia-da-24-miliardi-in-norvegia/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Bubo-Bubo-gufo-reale.jpg",
-      "data": "04/12/2026",
-      "categoria": "Mondo",
-      "sommario": "In Norvegia i ricorsi di cittadini e ambientalisti fermano un progetto miliardario per l'intelligenza artificiale, tra biodiversità e consumi energetici"
-    },
-    {
-      "titolo": "Il 2027 sarà l’Anno internazionale del turismo sostenibile e resiliente: ma siamo sicuri che basti un’etichetta Onu per cambiare rotta?",
-      "link": "https://www.greenme.it/viaggi/il-2027-sara-lanno-internazionale-del-turismo-sostenibile-e-resiliente-ma-siamo-sicuri-che-basti-unetichetta-onu-per-cambiare-rotta/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/anno-internazionale-turismo_cover.jpg",
-      "data": "04/12/2026",
-      "categoria": "Società",
-      "sommario": "Da Tashkent arriva il via libera ufficiale al calendario verso il 2027 proclamato dalle Nazioni Unite. Tra conferenze globali, buoni propositi e una contradd..."
-    },
-    {
-      "titolo": "Due persone e un cane sono stati tratti in salvo dalle acque in piena che scorrevano veloci in Arizona",
-      "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "04/12/2026",
-      "categoria": "Animali",
-      "sommario": "Il video mostra i vigili del fuoco che estendono una scala sopra le acque in piena mentre gli occupanti del veicolo fuggono attraverso il tettuccio apribile."
-    },
-    {
-      "titolo": "Un’aquila reale salvata quando era ancora un pullo torna libera: l’addio di chi l’ha curata per mesi è commovente",
-      "link": "https://www.greenme.it/animali/animali-selvatici/aquila-reale-salvata-pulcino-addio/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Addio-aquila.jpg",
-      "data": "04/12/2026",
-      "categoria": "Salute",
-      "sommario": "Il commovente rilascio in natura davanti agli occhi dei bambini di un'aquila reale salvata quando era ancora un aquilotto dall'organizzazione spagnola AMUS a..."
     }
   ]
 }
