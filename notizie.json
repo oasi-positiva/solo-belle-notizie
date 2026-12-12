@@ -1,7 +1,61 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "I macachi giapponesi fanno le palle di neve solo per il gusto di giocarci.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "\"Stewardesses\" è la parola più lunga che si digita usando solo la mano sinistra.",
   "notizie": [
+    {
+      "titolo": "Vittoria per i delfini! I Paesi Bassi vietano la riproduzione in cattività e le importazioni, cosa aspetta l’Italia?",
+      "link": "https://www.greenme.it/animali/paesi-bassi-fermeranno-allevamento-delfini-cattivita/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2025/10/Delfini-1.jpg",
+      "data": "11/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Svolta nei Paesi Bassi per la tutela dei cetacei: il viceministro Silvio Erkens annuncia lo stop all'allevamento dei delfini in cattività entro 2 anni e limi..."
+    },
+    {
+      "titolo": "Il Brasile ha anche un’Amazzonia sott’acqua: mappata la più grande foresta marina tropicale del mondo, grande quasi quanto la Calabria",
+      "link": "https://www.greenme.it/ambiente/natura/il-brasile-ha-anche-unamazzonia-sottacqua-mappata-la-piu-grande-foresta-marina-tropicale-del-mondo-grande-quasi-quanto-la-calabria/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Brasile-Amazzonia-sottomarina.jpg",
+      "data": "11/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Dieci anni di ricerche hanno svelato una gigantesca foresta sommersa al largo del Brasile, preziosa per la biodiversità e il clima"
+    },
+    {
+      "titolo": "I soccorritori impiegano 3 ore per tirare fuori dal fango una mandria di bisonti: \"Il benessere degli animali è sempre una priorità\"",
+      "link": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "11/12/2026",
+      "categoria": "Animali",
+      "sommario": "Le incredibili riprese dei primi soccorritori che salvano una mandria di bisonti europei sprofondati nel fango fino alle corna sono diventate virali nella notte di lunedì. Vigili del fuoco e..."
+    },
+    {
+      "titolo": "La Terra potrebbe dover la sua esistenza a gigantesche tempeste magnetiche su stelle morenti",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "11/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Potenti tempeste magnetiche e una gigantesca eruzione sulla gigante rossa Mira hanno rivelato un meccanismo precedentemente trascurato per la diffusione degli elementi costitutivi delle..."
+    },
+    {
+      "titolo": "Una svolta nella fusione nucleare potrebbe contribuire a liberare la potenza del Sole sulla Terra",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "05/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati dell'EPFL hanno sviluppato una nuova teoria che potrebbe contribuire a superare una delle maggiori sfide della fusione nucleare: mantenere stabile il plasma surriscaldato..."
+    },
+    {
+      "titolo": "Gli scritenti finalmente decifrano il codice segreto di una serratura di un relitto di 400 anni fa",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "05/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati hanno utilizzato una tecnologia avanzata di scansione TC per decifrare il codice segreto di quattro lettere di una serratura a combinazione recuperata da un relitto di oltre 400 anni fa..."
+    },
     {
       "titolo": "Temu e Shein come i negozi fisici: l’Ue vuole imporre le stesse regole di sicurezza per chi compra online",
       "link": "https://www.greenme.it/lifestyle/sai-cosa-compri/temu-e-shein-come-i-negozi-fisici-lue-vuole-imporre-le-stesse-regole-di-sicurezza-per-chi-compra-online/",
@@ -28,33 +82,6 @@
       "data": "09/12/2026",
       "categoria": "Mondo",
       "sommario": "Il Centro Trapianti dell'Ospedale dell'Università Emory è diventato il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti di organi riusciti in un solo anno. Con il sorriso..."
-    },
-    {
-      "titolo": "Una specie umana estinta è sopravvissuta dove gli scienziati pensavano che non potesse farlo",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "04/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Antichi denti fossili rivelano che l'Homo erectus sopravvisse nelle fitte foreste pluviali tropicali centinaia di migliaia di anni fa, mettendo in discussione ipotesi di lunga data..."
-    },
-    {
-      "titolo": "Gli scienziati scoprono una regola nascosta della chimica che potrebbe rendere le celle a combustibile meno costose",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "04/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli scienziati hanno scoperto un principio chimico nascosto che spiega perché le coppie di atomi possono superare le prestazioni dei singoli atomi nelle reazioni critiche di conversione energetica..."
-    },
-    {
-      "titolo": "Uno degli insetti più grandi del mondo sta facendo un incredibile ritorno",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "04/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Dopo essere stato portato sull'orlo dell'estinzione, uno degli insetti più pesanti del mondo sta registrando una notevole ripresa in Nuova Zelanda. Gli ambientalisti hanno rilasciato..."
     },
     {
       "titolo": "Rischia di perdere la vista per aver spostato i coralli del suo acquario a causa di una potente tossina: cos’è successo",
@@ -217,42 +244,6 @@
       "data": "07/12/2026",
       "categoria": "Mondo",
       "sommario": "Secondo un ente ambientale, la ripresa è favorita dalle tutele legali, dalla riduzione dell'inquinamento e da una maggiore conservazione."
-    },
-    {
-      "titolo": "Una svolta nella fusione nucleare potrebbe contribuire a liberare la potenza del Sole sulla Terra",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "05/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati dell'EPFL hanno sviluppato una nuova teoria che potrebbe contribuire a superare una delle maggiori sfide della fusione nucleare: mantenere stabile il plasma surriscaldato..."
-    },
-    {
-      "titolo": "I bambini di Neanderthal crescevano molto più in fretta dei nostri: l’incredibile scoperta in un fossile di 50mila anni fa",
-      "link": "https://www.greenme.it/scienza-e-tecnologia/archeologia/i-bambini-di-neanderthal-crescevano-molto-piu-in-fretta-dei-nostri-lincredibile-scoperta-in-un-fossile-di-50mila-anni-fa/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/04/Neanderthal.jpg",
-      "data": "05/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "A sei mesi aveva denti da lattante e ossa da bimbo molto più grande: dentro Amud 7 affiora il primo scarto netto tra età dentale e crescita del corpo"
-    },
-    {
-      "titolo": "Gli scettici finalmente decifrano il codice segreto di un lucchetto di un relitto di 400 anni fa",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "05/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati hanno utilizzato una tecnologia avanzata di scansione TC per decifrare il codice segreto di quattro lettere di una serratura a combinazione recuperata da un relitto navale risalente a oltre 400 anni fa..."
-    },
-    {
-      "titolo": "Un'organizzazione benefica per la fauna selvatica lancia una campagna a favore degli uccelli in inverno",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "05/12/2026",
-      "categoria": "Animali",
-      "sommario": "Il Cornwall Wildlife Trust si propone di raccogliere 20.000 sterline per contribuire al ripristino degli habitat."
     }
   ]
 }
