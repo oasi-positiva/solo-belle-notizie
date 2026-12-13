@@ -1,7 +1,16 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "\"Stewardesses\" è la parola più lunga che si digita usando solo la mano sinistra.",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "I pipistrelli girano sempre a sinistra quando escono da una grotta.",
   "notizie": [
+    {
+      "titolo": "È italiano il Conservatorio che ha conferito le prime due lauree al mondo in ukulele, è quello di Alessandria",
+      "link": "https://www.greenme.it/lifestyle/arte-e-cultura/lauree-ukulele-conservatorio-alessandria/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/primi-laureati-al-mondo_ukulele-c.jpg",
+      "data": "12/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il Conservatorio ‘Antonio Vivaldi’ di Alessandria ha consegnato le prime due lauree al mondo in Musiche Tradizionali – Indirizzo: Ukulele. I neolaureati, Dav..."
+    },
     {
       "titolo": "Vittoria per i delfini! I Paesi Bassi vietano la riproduzione in cattività e le importazioni, cosa aspetta l’Italia?",
       "link": "https://www.greenme.it/animali/paesi-bassi-fermeranno-allevamento-delfini-cattivita/",
@@ -37,24 +46,6 @@
       "data": "11/12/2026",
       "categoria": "Mondo",
       "sommario": "Potenti tempeste magnetiche e una gigantesca eruzione sulla gigante rossa Mira hanno rivelato un meccanismo precedentemente trascurato per la diffusione degli elementi costitutivi delle..."
-    },
-    {
-      "titolo": "Una svolta nella fusione nucleare potrebbe contribuire a liberare la potenza del Sole sulla Terra",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "05/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati dell'EPFL hanno sviluppato una nuova teoria che potrebbe contribuire a superare una delle maggiori sfide della fusione nucleare: mantenere stabile il plasma surriscaldato..."
-    },
-    {
-      "titolo": "Gli scritenti finalmente decifrano il codice segreto di una serratura di un relitto di 400 anni fa",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "05/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati hanno utilizzato una tecnologia avanzata di scansione TC per decifrare il codice segreto di quattro lettere di una serratura a combinazione recuperata da un relitto di oltre 400 anni fa..."
     },
     {
       "titolo": "Temu e Shein come i negozi fisici: l’Ue vuole imporre le stesse regole di sicurezza per chi compra online",
