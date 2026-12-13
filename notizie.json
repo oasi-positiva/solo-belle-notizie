@@ -1,7 +1,43 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "I pipistrelli girano sempre a sinistra quando escono da una grotta.",
+  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
+  "curiosita": "I denti dei roditori non smettono mai di crescere.",
   "notizie": [
+    {
+      "titolo": "Questo cestino intelligente riconosce i rifiuti e sa anche quando deve essere svuotato: l’innovazione tutta italiana",
+      "link": "https://www.greenme.it/ambiente/rifiuti-e-riciclaggio/questo-cestino-intelligente-riconosce-i-rifiuti-e-sa-anche-quando-deve-essere-svuotato-linnovazione-tutta-italiana/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/ganiga.jpg",
+      "data": "13/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Ganiga sviluppa cestini intelligenti che riconoscono i rifiuti e ottimizzano la raccolta differenziata, conquistando il Premio Sviluppo Sostenibile del 2026"
+    },
+    {
+      "titolo": "Sono stata a Fabriano e ti spiego perché dovresti perderti anche tu nella magia della città della carta (e dei suoi vicoli)",
+      "link": "https://www.greenme.it/viaggi/italia/fabriano-citta-della-carta/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Fabriano-3-Piazza-del-Comune-copertina.jpg",
+      "data": "13/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Alla scoperta di Fabriano: il nostro nella magia della città della carta con la sua meravigliosa Piazza del Comune, il Duomo e i set della serie tv “Che Dio ..."
+    },
+    {
+      "titolo": "Il vomito fossilizzato rivela la vita segreta dei mostri marini del Giurassico",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "13/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il vomito fossilizzato ha rivelato che i plesiosauri probabilmente cacciavano in acque profonde prima di nuotare vicino alla riva per espellere i resti indigestibili dei loro pasti. ..."
+    },
+    {
+      "titolo": "Le emissioni globali derivanti dai combustibili fossili stanno finalmente diminuendo, ma c'è un problema",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "13/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Si prevede che le emissioni globali di combustibili fossili diminuiranno nel 2026, ma l'aumento delle emissioni dovute ai cambiamenti nell'uso del suolo sta spingendo le emissioni totali di anidride carbonica a livelli ancora più elevati...."
+    },
     {
       "titolo": "È italiano il Conservatorio che ha conferito le prime due lauree al mondo in ukulele, è quello di Alessandria",
       "link": "https://www.greenme.it/lifestyle/arte-e-cultura/lauree-ukulele-conservatorio-alessandria/",
