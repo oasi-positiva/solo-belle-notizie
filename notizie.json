@@ -1,7 +1,43 @@
 {
   "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "I denti dei roditori non smettono mai di crescere.",
+  "curiosita": "\"Facetious\" e \"abstemious\" contengono tutte le vocali nell'ordine corretto, così come \"arsenious\", che significa \"contenente arsenico\".",
   "notizie": [
+    {
+      "titolo": "Sta arrivando il solstizio d’inverno: quando vivremo il giorno più corto (e la notte più lunga) dell’anno",
+      "link": "https://www.greenme.it/scienza-e-tecnologia/astronomia/solstizio-inverno-quando-giorno-piu-corto-anno/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2022/12/solstizio-inverno.jpg",
+      "data": "14/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il solstizio d’inverno coincide col giorno più corto dell’anno, considerato un momento di luce e rinascita: nel nostro emisfero quest'anno cadrà il 21 dicembre"
+    },
+    {
+      "titolo": "180 grammi in mano, oltre 80 KG di terra e minerali alle spalle: la verità nascosta dietro ogni nuovo smartphone che compriamo",
+      "link": "https://www.greenme.it/scienza-e-tecnologia/mobile/grammi-in-mano-oltre-80-kg-di-terra-e-minerali-alle-spalle-la-verita-nascosta-dietro-ogni-nuovo-smartphone-che-compriamo/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/09/riparazione-smartphone.jpg",
+      "data": "14/12/2026",
+      "categoria": "Mondo",
+      "sommario": "L'oggetto più sostenibile non è quello riciclato, ma quello che non ricompriamo: il peso invisibile che portiamo in tasca ogni giorno"
+    },
+    {
+      "titolo": "Rubato nella notte l’albero di Natale dell’Ospedale Betania di Napoli: c’erano biglietti di auguri e incoraggiamenti di guarigione",
+      "link": "https://www.greenme.it/lifestyle/costume-e-societa/rubato-albero-natale-ospedale/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Rubato-albero-di-Natale.jpg",
+      "data": "14/12/2026",
+      "categoria": "Salute",
+      "sommario": "Furto nella notte del 13 dicembre all'Ospedale Evangelico Betania di Ponticelli: sradicato l'albero di Natale con i messaggi dei familiari. Indaga la Polizia..."
+    },
+    {
+      "titolo": "Le ostriche stanno tornando dopo l'estinzione nelle Highlands scozzesi avvenuta oltre 100 anni fa",
+      "link": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "07/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Uno dei primi progetti europei di ripopolamento delle ostriche autoctone ha riportato questi splendidi bivalvi nei mari costieri delle Highlands scozzesi. Descritto..."
+    },
     {
       "titolo": "Questo cestino intelligente riconosce i rifiuti e sa anche quando deve essere svuotato: l’innovazione tutta italiana",
       "link": "https://www.greenme.it/ambiente/rifiuti-e-riciclaggio/questo-cestino-intelligente-riconosce-i-rifiuti-e-sa-anche-quando-deve-essere-svuotato-linnovazione-tutta-italiana/",
@@ -208,69 +244,6 @@
       "data": "08/12/2026",
       "categoria": "Mondo",
       "sommario": "Il Sole è sorprendentemente ricco di argento, contenendone il 55% in più rispetto a quanto precedentemente stimato dagli scienziati. La scoperta risolve un enigma cosmico vecchio di decenni e potrebbe..."
-    },
-    {
-      "titolo": "La seconda vita dei nostri vestiti può costare un braccio o una gamba a chi li ricicla nelle fabbriche in India",
-      "link": "https://www.greenme.it/lifestyle/moda/la-seconda-vita-dei-nostri-vestiti-puo-costare-un-braccio-o-una-gamba-a-chi-li-ricicla-nelle-fabbriche-in-india/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/tessile_india.jpeg",
-      "data": "07/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Ogni anno, nella città indiana di Panipat, vengono lavorate oltre un milione di tonnellate di abiti usati provenienti da tutto il mondo. Ma dietro il busines..."
-    },
-    {
-      "titolo": "Le ostriche stanno tornando dopo l'estinzione dalle Highlands scozzesi di oltre 100 anni fa",
-      "link": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "07/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Uno dei primi progetti di ripristino delle ostriche autoctone in Europa ha riportato questi splendidi bivalvi nei mari costieri delle Highlands scozzesi. Descritto..."
-    },
-    {
-      "titolo": "Collant smagliati? In Spagna riparte una fabbrica di nylon che punterà sul riciclo dei tessuti con gli enzimi",
-      "link": "https://www.greenme.it/esg/economia-circolare/collant-smagliati-in-spagna-riparte-una-fabbrica-di-nylon-che-puntera-sul-riciclo-dei-tessuti-con-gli-enzimi/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/azienda-riciclo-nylon.jpg",
-      "data": "07/12/2026",
-      "categoria": "Società",
-      "sommario": "Una fabbrica spagnola punta a recuperare il nylon con gli enzimi: come riciclare e riutilizzare i nostri vecchi capi sintetici"
-    },
-    {
-      "titolo": "La rinascita record delle megattere in Brasile: da 3.400 a circa 35.000 esemplari (grazie allo stop alla caccia)",
-      "link": "https://www.greenme.it/animali/rinascita-megattere-brasile/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Rinascita-megattere-Brasile.jpg",
-      "data": "07/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Dalle 3.400 megattere del 2002 a circa 35.000 esemplari al largo del Brasile: il ritorno record nell'arcipelago di Abrolhos grazie alla moratoria del 1986, m..."
-    },
-    {
-      "titolo": "Agricoltura UE: cresce il ruolo delle rinnovabili nelle aziende, ma le emissioni restano alte",
-      "link": "https://www.rinnovabili.it/agrifood/agricoltura/agricoltura-sostenibile-ue-rinnovabili-emissioni-aziende-agricole/",
-      "fonte": "Rinnovabili.it",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "07/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Le aziende agricole europee stanno aumentando il proprio contributo alla produzione di energia rinnovabile, soprattutto attraverso gli impianti solari. Nel 2..."
-    },
-    {
-      "titolo": "Le lontre tornano nei fiumi gallesi dopo 50 anni",
-      "link": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "07/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Secondo un'agenzia per l'ambiente, la ripresa è favorita dalle tutele legali, dalla riduzione dell'inquinamento e da una maggiore conservazione."
-    },
-    {
-      "titolo": "Le lontre fanno un ritorno \"straordinario\" nei fiumi dopo 50 anni",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "07/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Secondo un ente ambientale, la ripresa è favorita dalle tutele legali, dalla riduzione dell'inquinamento e da una maggiore conservazione."
     }
   ]
 }
