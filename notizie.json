@@ -1,7 +1,61 @@
 {
   "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "\"Facetious\" e \"abstemious\" contengono tutte le vocali nell'ordine corretto, così come \"arsenious\", che significa \"contenente arsenico\".",
+  "curiosita": "Le lontre di mare si tengono per mano mentre dormono per non separarsi.",
   "notizie": [
+    {
+      "titolo": "Euclid scopre il quasar più antico mai osservato, battendo il suo stesso record: brillava quando l’Universo era appena nato",
+      "link": "https://www.greenme.it/scienza-e-tecnologia/astronomia/euclid-scopre-il-quasar-piu-antico-mai-osservato-battendo-il-suo-stesso-record-brillava-quando-luniverso-era-appena-nato/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/07/Quasar-dorato-con-campo-cosmico-in-dettaglio-1.jpg",
+      "data": "14/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Euclid e James Webb svelano il quasar più antico mai osservato, alimentato da un buco nero di 360 milioni di masse solari. Ecco cosa rivela la scoperta."
+    },
+    {
+      "titolo": "Il Consorzio RenOils, bilancio e progetti dopo dieci anni di attività",
+      "link": "https://www.rinnovabili.it/economia-circolare/riciclo/il-consorzio-renoils-bilancio-e-progetti/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "14/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il Consorzio RenOils sta andando nella giusta direzione. La sua raccolta di oli e grassi alimentari esausti coinvolge aziende della ristorazione, industrie a..."
+    },
+    {
+      "titolo": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "14/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredict..."
+    },
+    {
+      "titolo": "Scientists uncover a surprising reason why some children struggle with math",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "14/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as tw..."
+    },
+    {
+      "titolo": "Your brain has a hidden filter that helps decide which memories to keep",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "08/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. Th..."
+    },
+    {
+      "titolo": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "08/12/2026",
+      "categoria": "Mondo",
+      "sommario": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could ..."
+    },
     {
       "titolo": "Sta arrivando il solstizio d’inverno: quando vivremo il giorno più corto (e la notte più lunga) dell’anno",
       "link": "https://www.greenme.it/scienza-e-tecnologia/astronomia/solstizio-inverno-quando-giorno-piu-corto-anno/",
@@ -28,15 +82,6 @@
       "data": "14/12/2026",
       "categoria": "Salute",
       "sommario": "Furto nella notte del 13 dicembre all'Ospedale Evangelico Betania di Ponticelli: sradicato l'albero di Natale con i messaggi dei familiari. Indaga la Polizia..."
-    },
-    {
-      "titolo": "Le ostriche stanno tornando dopo l'estinzione nelle Highlands scozzesi avvenuta oltre 100 anni fa",
-      "link": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "07/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Uno dei primi progetti europei di ripopolamento delle ostriche autoctone ha riportato questi splendidi bivalvi nei mari costieri delle Highlands scozzesi. Descritto..."
     },
     {
       "titolo": "Questo cestino intelligente riconosce i rifiuti e sa anche quando deve essere svuotato: l’innovazione tutta italiana",
@@ -190,60 +235,6 @@
       "data": "09/12/2026",
       "categoria": "Mondo",
       "sommario": "Le 10 ricette di tendenza del 2026 secondo Google raccontano il nostro amore per il pane, i dolci tradizionali e le conserve fatte in casa"
-    },
-    {
-      "titolo": "Ora ti puoi sposare tra i megaliti di Stonehenge: il sito archeologico apre ai matrimoni civili. Quanto costerà?",
-      "link": "https://www.greenme.it/lifestyle/costume-e-societa/ora-ti-puoi-sposare-tra-i-megaliti-di-stonehenge-il-sito-archeologico-apre-ai-matrimoni-civili-quanto-costera/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/matrimonio-a-Stonehenge.jpg",
-      "data": "08/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Stonehenge apre ai matrimoni civili dal 2027: quattro date disponibili, cerimonie al tramonto e ricavi destinati alla tutela del patrimonio"
-    },
-    {
-      "titolo": "Siamo andati alla scoperta di Bellagio, la perla del Lago di Como con le sue scalinate storiche che regalano scorci che tutto il mondo ci invidia",
-      "link": "https://www.greenme.it/viaggi/italia/bellagio-perla-lago-di-como/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Bellagio-1-lago-copertina.jpg",
-      "data": "08/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Siamo stati a Bellagio, la perla del Lago di Como. Dalle magnifiche ville alle scalinate storiche come Salita Serbelloni fino a Piazza Mazzini e alle torri m..."
-    },
-    {
-      "titolo": "Non solo castelli e mercatini di Natale: perché dovresti visitare Cracovia, appena premiata per il turismo sostenibile",
-      "link": "https://www.greenme.it/viaggi/europa/non-solo-castelli-e-mercatini-di-natale-perche-dovresti-visitare-cracovia-appena-premiata-per-il-turismo-sostenibile/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/04/cracovia.jpg",
-      "data": "08/12/2026",
-      "categoria": "Società",
-      "sommario": "Cracovia è la prima città polacca premiata da Green Destinations. Scopri i suoi parchi, i luoghi meno turistici e come visitarla in modo sostenibile."
-    },
-    {
-      "titolo": "Una proteina estratta dall’iguana è capace di fermare Dengue, Febbre Gialla e West Nile (ma la ricerca è appena iniziata)",
-      "link": "https://www.greenme.it/salute-e-alimentazione/salute/iguana-dengue-febbre-gialla-west-nile-virus/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/iguana_proteina-dengue-c.jpg",
-      "data": "08/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "L’iguana potrebbe proteggere l’uomo da dengue, febbre gialla e West Nile: una proteina estratta dal suo sistema immunitario, infatti, è in grado di ridurre f..."
-    },
-    {
-      "titolo": "Il tuo cervello ha un filtro nascosto che aiuta a decidere quali ricordi conservare",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "08/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati hanno scoperto che l'amigdala funge da potente filtro della memoria, aiutando il cervello a decidere quali esperienze conservare e quali dimenticare."
-    },
-    {
-      "titolo": "Il Sole contiene il 55% di argento in più di quanto pensassimo, risolvendo un mistero cosmico",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "08/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il Sole è sorprendentemente ricco di argento, contenendone il 55% in più rispetto a quanto precedentemente stimato dagli scienziati. La scoperta risolve un enigma cosmico vecchio di decenni e potrebbe..."
     }
   ]
 }
