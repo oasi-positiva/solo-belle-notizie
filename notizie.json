@@ -1,7 +1,25 @@
 {
-  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
-  "curiosita": "In Svezia esiste la 'Fika': prendersi una pausa caffè per godersi le cose belle della vita.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "Se si pianta un seme di mela, è quasi certo che crescerà un albero di un tipo di mela diverso.",
   "notizie": [
+    {
+      "titolo": "Un ranch dell'Outback australiano diventerà un'ampia riserva naturale grazie alla donazione di una famiglia britannica",
+      "link": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "16/12/2026",
+      "categoria": "Animali",
+      "sommario": "Un ex ranch dell'outback, brulicante di specie selvatiche minacciate di estinzione, sta per essere trasformato in una vasta riserva naturale. La trasformazione è stata resa possibile grazie alla..."
+    },
+    {
+      "titolo": "Pianificare il ritorno di uno degli uccelli più rari della Scozia",
+      "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "16/12/2026",
+      "categoria": "Animali",
+      "sommario": "I ricercatori stanno utilizzando la modellazione statistica per contribuire a comprendere quali siano le misure di conservazione più efficaci per proteggere il gallo cedrone, una specie minacciata."
+    },
     {
       "titolo": "Chiedono aiuto al veterinario per trovare una nuova famiglia per il loro cane, ma poi lo abbandonano per strada: lui li riconosce e li denuncia",
       "link": "https://www.greenme.it/pet/cani/chiedono-aiuto-veterinario-abbandonano-per-strada/",
