@@ -1,7 +1,52 @@
 {
-  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Le lontre di mare si tengono per mano mentre dormono per non separarsi.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "Tutti i presidenti degli Stati Uniti hanno indossato gli occhiali; a qualcuno semplicemente non piaceva essere visto indossarli in pubblico.",
   "notizie": [
+    {
+      "titolo": "Attrice si tuffa in un fiume pieno di coccodrilli per salvare un cane caduto nelle acque torbide: il gesto d’amore di Jonalyn Saxer",
+      "link": "https://www.greenme.it/pet/cani/attrice-si-tuffa-fiume-salva-cane/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Salva-cane.jpg",
+      "data": "15/12/2026",
+      "categoria": "Animali",
+      "sommario": "Jonalyn Saxer, attrice del musical Mean Girls, si è tuffata nel fiume Melaka a Malacca in Malesia e ha salvato un cane precipitato da un balcone al secondo p..."
+    },
+    {
+      "titolo": "Gli archeologi seguono i tunnel dei vecchi saccheggiatori fino a due tombe maya non aperte e a una grande scoperta",
+      "link": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "15/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli archeologi in Guatemala stanno osservando per la prima volta un paio di tombe maya appena scoperte e intatte che potrebbero cambiare il modo in cui vedono quell'antica..."
+    },
+    {
+      "titolo": "Un ospedale di Atlanta diventa il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti in un solo anno",
+      "link": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "09/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il Centro Trapianti dell'Ospedale dell'Università Emory è diventato il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti di organi riusciti in un solo anno. Con il sorriso..."
+    },
+    {
+      "titolo": "I cristalli più antichi della Terra stanno riscrivendo la storia dell'origine del nostro pianeta",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "15/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Antichi cristalli provenienti dall'Australia occidentale hanno rivelato prove convincenti del fatto che la Terra potrebbe aver formato i continenti e riciclato la sua crosta per oltre 4 miliardi..."
+    },
+    {
+      "titolo": "Il telescopio spaziale Roman della NASA \"spegne\" una stella in uno straordinario passo avanti tecnologico",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "16/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il telescopio spaziale Roman della NASA ha dimostrato una straordinaria capacità di bloccare oltre il 99,9999% della luce di una stella, rivelando potenzialmente pianeti lontani..."
+    },
     {
       "titolo": "Euclid scopre il quasar più antico mai osservato, battendo il suo stesso record: brillava quando l’Universo era appena nato",
       "link": "https://www.greenme.it/scienza-e-tecnologia/astronomia/euclid-scopre-il-quasar-piu-antico-mai-osservato-battendo-il-suo-stesso-record-brillava-quando-luniverso-era-appena-nato/",
@@ -37,24 +82,6 @@
       "data": "14/12/2026",
       "categoria": "Mondo",
       "sommario": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as tw..."
-    },
-    {
-      "titolo": "Your brain has a hidden filter that helps decide which memories to keep",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "08/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. Th..."
-    },
-    {
-      "titolo": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "08/12/2026",
-      "categoria": "Mondo",
-      "sommario": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could ..."
     },
     {
       "titolo": "Sta arrivando il solstizio d’inverno: quando vivremo il giorno più corto (e la notte più lunga) dell’anno",
@@ -183,15 +210,6 @@
       "sommario": "Dalla crusca dei cereali nascono piatti e vaschette commestibili, compostabili e senza plastica: l'innovazione di Bonfitaly premiata per l'economia circolare"
     },
     {
-      "titolo": "Un ospedale di Atlanta diventa il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti in un solo anno",
-      "link": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "09/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il Centro Trapianti dell'Ospedale dell'Università Emory è diventato il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti di organi riusciti in un solo anno. Con il sorriso..."
-    },
-    {
       "titolo": "Rischia di perdere la vista per aver spostato i coralli del suo acquario a causa di una potente tossina: cos’è successo",
       "link": "https://www.greenme.it/salute-e-alimentazione/salute/rischia-di-perdere-la-vista-per-aver-spostato-i-coralli-del-suo-acquario-a-causa-di-una-potente-tossina-cose-successo/",
       "fonte": "GreenMe",
@@ -226,15 +244,6 @@
       "data": "10/12/2026",
       "categoria": "Scienza & Tech",
       "sommario": "Una spedizione nella Fossa delle Marianne ha portato alla luce prove delle più profonde eruzioni vulcaniche sottomarine esplosive mai registrate. Gli scienziati hanno scoperto vulcani..."
-    },
-    {
-      "titolo": "Dalla pastiera alle olive in salamoia: le 10 ricette di tendenza su Google nel 2026 (e al primo posto ce n’è una fra le più antiche al mondo)",
-      "link": "https://www.greenme.it/lifestyle/dalla-pastiera-alle-olive-in-salamoia-le-10-ricette-di-tendenza-su-google-nel-2026-e-al-primo-posto-ce-ne-una-fra-le-piu-antiche-al-mondo/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/olive-salamoia.jpg",
-      "data": "09/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Le 10 ricette di tendenza del 2026 secondo Google raccontano il nostro amore per il pane, i dolci tradizionali e le conserve fatte in casa"
     }
   ]
 }
