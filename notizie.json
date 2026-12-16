@@ -1,7 +1,61 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "Tutti i presidenti degli Stati Uniti hanno indossato gli occhiali; a qualcuno semplicemente non piaceva essere visto indossarli in pubblico.",
+  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
+  "curiosita": "In Svezia esiste la 'Fika': prendersi una pausa caffè per godersi le cose belle della vita.",
   "notizie": [
+    {
+      "titolo": "Chiedono aiuto al veterinario per trovare una nuova famiglia per il loro cane, ma poi lo abbandonano per strada: lui li riconosce e li denuncia",
+      "link": "https://www.greenme.it/pet/cani/chiedono-aiuto-veterinario-abbandonano-per-strada/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Adozione-cucciolo.jpg",
+      "data": "16/12/2026",
+      "categoria": "Animali",
+      "sommario": "A Civita Castellana, in provincia di Viterbo, due persone chiedono aiuto a un veterinario per far adottare il loro cucciolo di 8 mesi, ma lo abbandonano per ..."
+    },
+    {
+      "titolo": "Il lato oscuro degli alberi di Natale: pesticidi in 19 su 21 testati (e in 8 sono stati trovati anche PFAS)",
+      "link": "https://www.greenme.it/lifestyle/speciale-natale/il-lato-oscuro-degli-alberi-di-natale-pesticidi-in-19-su-21-testati-e-in-8-sono-stati-trovati-anche-pfas/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/alberi-di-natale-pesticid.jpg",
+      "data": "16/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Dietro la scelta dell'albero di Natale c'è anche un aspetto che spesso passa inosservato: il modo in cui viene coltivato. Un test tedesco ha trovato residui ..."
+    },
+    {
+      "titolo": "Questa è stata eletta la destinazione più romantica del mondo, è un paradiso di biodiversità nel cuore dell’Oceano Indiano",
+      "link": "https://www.greenme.it/viaggi/mondo/questa-e-stata-eletta-la-destinazione-piu-romantica-del-mondo-e-un-paradiso-di-biodiversita-nel-cuore-delloceano-indiano/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/seychelles-3.jpg",
+      "data": "16/12/2026",
+      "categoria": "Animali",
+      "sommario": "Le Seychelles sono state nominate World's Most Romantic Destination 2026 ai World Travel Awards. Un premio che celebra natura, biodiversità e ritmi lenti del..."
+    },
+    {
+      "titolo": "Legge Aree Idonee Marche, il Consiglio regionale approva il testo",
+      "link": "https://www.rinnovabili.it/energia/fotovoltaico/legge-aree-idonee-marche-testo/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "16/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Ass. Bugaro: “È una ‘legge di emulsione’ perché riesce a tenere insieme due esigenze apparentemente contrapposte: tutela del patrimonio paesaggistico, ambien..."
+    },
+    {
+      "titolo": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "16/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities a..."
+    },
+    {
+      "titolo": "Galaxy discovery casts light on how stars form",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "16/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions."
+    },
     {
       "titolo": "Attrice si tuffa in un fiume pieno di coccodrilli per salvare un cane caduto nelle acque torbide: il gesto d’amore di Jonalyn Saxer",
       "link": "https://www.greenme.it/pet/cani/attrice-si-tuffa-fiume-salva-cane/",
@@ -19,15 +73,6 @@
       "data": "15/12/2026",
       "categoria": "Scienza & Tech",
       "sommario": "Gli archeologi in Guatemala stanno osservando per la prima volta un paio di tombe maya appena scoperte e intatte che potrebbero cambiare il modo in cui vedono quell'antica..."
-    },
-    {
-      "titolo": "Un ospedale di Atlanta diventa il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti in un solo anno",
-      "link": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "09/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il Centro Trapianti dell'Ospedale dell'Università Emory è diventato il primo nella storia degli Stati Uniti a eseguire 1.000 trapianti di organi riusciti in un solo anno. Con il sorriso..."
     },
     {
       "titolo": "I cristalli più antichi della Terra stanno riscrivendo la storia dell'origine del nostro pianeta",
