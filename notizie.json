@@ -1,7 +1,61 @@
 {
   "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "Nell'Empire State Building ci sono più di 10 milioni di mattoni!",
+  "curiosita": "In Fantasia di Disney, il nome del mago è \"Yensid\" (Disney al contrario).",
   "notizie": [
+    {
+      "titolo": "Questo toporagno pesa meno di una monetina: dopo oltre 80 anni scoperta una nuova specie di mammifero negli Usa",
+      "link": "https://www.greenme.it/animali/animali-selvatici/scoperto-in-colorado-toporagno-miip%ca%89v%ca%89chi/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/toporagno.jpg",
+      "data": "17/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Scoperto in Colorado il toporagno Miipʉvʉchi (Sorex miipuvuchi): è il primo nuovo mammifero terrestre trovato negli USA dal 1938. Ce ne sono solo 9 esemplari..."
+    },
+    {
+      "titolo": "Proposta di legge UE sull’economia circolare, i vantaggi per aziende e consumatori",
+      "link": "https://www.rinnovabili.it/economia-circolare/riciclo/legge-economia-circolare-ue-vantaggi-aziende-consumatori/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "17/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Le materie prime preziose, compresi gli elementi delle terre rare, possono essere recuperate e non andare perse.\nL'articolo Proposta di legge UE sull’economi..."
+    },
+    {
+      "titolo": "La \"Cappella Sistina delle Ande\" e i suoi sontuosi affreschi riaprono dopo anni di restauro",
+      "link": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "17/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Una chiesa del XVII secolo decorata con spettacolari affreschi raffiguranti scene bibliche inframmezzate da immagini della cultura indigena andina è stata riaperta in Bolivia dopo un lungo..."
+    },
+    {
+      "titolo": "Gli antichi \"vermi pene\" custodiscono segreti genetici risalenti agli albori della vita animale",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "17/12/2026",
+      "categoria": "Animali",
+      "sommario": "Antichi vermi marini con genomi straordinariamente ben conservati stanno aiutando gli scienziati a svelare i segreti dell'evoluzione animale risalenti a 540 milioni di anni fa..."
+    },
+    {
+      "titolo": "Addio plastica? Gli scienziati coltivano un supermateriale che rivaleggia con il metallo in termini di resistenza",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "17/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli scienziati hanno modificato geneticamente dei batteri per far crescere materiali biodegradabili che sono resistenti quanto alcuni metalli, ma rimangono flessibili, trasparenti e pieghevoli. Il..."
+    },
+    {
+      "titolo": "Le antiche pareti delle caverne hanno nascosto il DNA umano per migliaia di anni",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "17/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati hanno scoperto che le pareti delle caverne possono conservare il DNA umano antico per migliaia di anni, rivelando tracce invisibili di uomini preistorici. La scoperta..."
+    },
     {
       "titolo": "Carta stagnola, tappi e coperchi dello yogurt: ecco perché dovresti fare una pallina prima di buttarli",
       "link": "https://www.greenme.it/ambiente/rifiuti-e-riciclaggio/carta-stagnola-tappi-e-coperchi-dello-yogurt-ecco-perche-dovresti-fare-una-pallina-prima-di-buttarli/",
