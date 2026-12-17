@@ -1,15 +1,15 @@
 {
-  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Gli eschimesi hanno oltre 15 parole per la parola inglese \"Snow\" (neve)",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "Nell'Empire State Building ci sono più di 10 milioni di mattoni!",
   "notizie": [
     {
-      "titolo": "Un superfood molto diffuso potrebbe aiutare a combattere la carenza di vitamina B12",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "10/12/2026",
+      "titolo": "Carta stagnola, tappi e coperchi dello yogurt: ecco perché dovresti fare una pallina prima di buttarli",
+      "link": "https://www.greenme.it/ambiente/rifiuti-e-riciclaggio/carta-stagnola-tappi-e-coperchi-dello-yogurt-ecco-perche-dovresti-fare-una-pallina-prima-di-buttarli/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/alluminio.jpg",
+      "data": "17/12/2026",
       "categoria": "Mondo",
-      "sommario": "Manipolando le condizioni di illuminazione, gli scienziati hanno trasformato la spirulina in una fonte sostenibile di vitamina B12 biologicamente attiva, che può competere con la carne bovina."
+      "sommario": "Dalla carta stagnola alle capsule del caffè, anche piccoli gesti quotidiani possono migliorare il riciclo dell'alluminio. Ne abbiamo parlato con Stefano Stel..."
     },
     {
       "titolo": "Un ranch dell'Outback australiano diventerà un'ampia riserva naturale grazie alla donazione di una famiglia britannica",
