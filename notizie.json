@@ -1,24 +1,42 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "In media, ogni giorno 12 neonati vengono affidati ai genitori sbagliati.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "Sherlock Holmes NON ha MAI detto \"Elementare, mio caro Watson\"",
   "notizie": [
     {
-      "titolo": "I soccorritori impiegano 3 ore per tirare fuori una mandria di bisonti dal fango che li stava inghiottendo: \"Il benessere degli animali è sempre una priorità\"",
-      "link": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "11/12/2026",
-      "categoria": "Animali",
-      "sommario": "Le incredibili riprese che mostrano i soccorritori impegnati a salvare una mandria di bisonti d'Europa sprofondati nel fango fino alle corna sono diventate virali nella notte di lunedì. Vigili del fuoco e..."
+      "titolo": "Poste Italiane down, impossibile accedere all’app: cosa sta succedendo?",
+      "link": "https://www.greenme.it/scienza-e-tecnologia/mobile/poste-italiane-down-impossibile-accedere-allapp-cosa-sta-succedendo/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/01/poste-italiane-down.jpg",
+      "data": "18/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Avete provato più volte ad accedere all’app di Poste Italiane senza successo? Da questa mattina molti utenti lamentano lo stesso problema. Cosa sappiamo sul ..."
     },
     {
-      "titolo": "La Terra potrebbe dover la sua esistenza a gigantesche tempeste magnetiche su stelle morenti",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-      "fonte": "Science Daily",
+      "titolo": "Pablito, il cucciolo di scimmia che ha trovato conforto in un peluche ribattezzato il “Punch messicano”: vivrà la sua stessa vita in gabbia",
+      "link": "https://www.greenme.it/animali/pablito-cucciolo-scimmia-peluche/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Pablito-nuovo-Punch.jpg",
+      "data": "18/12/2026",
+      "categoria": "Animali",
+      "sommario": "Pablito, il cucciolo di scimmia ragno nato prematuro allo zoo di Irapuato in Messico, è già stato ribattezzato il \"Punch messicano\" per aver trovato conforto..."
+    },
+    {
+      "titolo": "I soccorritori impiegano 3 ore per tirare fuori dal fango una mandria di bisonti: \"Il benessere degli animali è sempre una priorità\"",
+      "link": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
+      "fonte": "Good News Network",
       "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
       "data": "11/12/2026",
+      "categoria": "Animali",
+      "sommario": "Le incredibili riprese dei primi soccorritori che salvano una mandria di bisonti europei sprofondati nel fango fino alle corna sono diventate virali nella notte di lunedì. Vigili del fuoco e guardie forestali..."
+    },
+    {
+      "titolo": "Ripristino della brughiera per \"ridurre il rischio di incendi e inondazioni\"",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "18/12/2026",
       "categoria": "Mondo",
-      "sommario": "Potenti tempeste magnetiche e una gigantesca eruzione sulla gigante rossa Mira hanno rivelato un meccanismo precedentemente trascurato per la diffusione degli elementi costitutivi delle..."
+      "sommario": "Gli interventi mirano a trattenere l'acqua nel paesaggio, catturare il carbonio e aumentare la vegetazione e la biodiversità."
     },
     {
       "titolo": "Questo toporagno pesa meno di una monetina: dopo oltre 80 anni scoperta una nuova specie di mammifero negli Usa",
