@@ -1,7 +1,25 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "In Fantasia di Disney, il nome del mago è \"Yensid\" (Disney al contrario).",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "In media, ogni giorno 12 neonati vengono affidati ai genitori sbagliati.",
   "notizie": [
+    {
+      "titolo": "I soccorritori impiegano 3 ore per tirare fuori una mandria di bisonti dal fango che li stava inghiottendo: \"Il benessere degli animali è sempre una priorità\"",
+      "link": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "11/12/2026",
+      "categoria": "Animali",
+      "sommario": "Le incredibili riprese che mostrano i soccorritori impegnati a salvare una mandria di bisonti d'Europa sprofondati nel fango fino alle corna sono diventate virali nella notte di lunedì. Vigili del fuoco e..."
+    },
+    {
+      "titolo": "La Terra potrebbe dover la sua esistenza a gigantesche tempeste magnetiche su stelle morenti",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "11/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Potenti tempeste magnetiche e una gigantesca eruzione sulla gigante rossa Mira hanno rivelato un meccanismo precedentemente trascurato per la diffusione degli elementi costitutivi delle..."
+    },
     {
       "titolo": "Questo toporagno pesa meno di una monetina: dopo oltre 80 anni scoperta una nuova specie di mammifero negli Usa",
       "link": "https://www.greenme.it/animali/animali-selvatici/scoperto-in-colorado-toporagno-miip%ca%89v%ca%89chi/",
@@ -280,60 +298,6 @@
       "data": "12/12/2026",
       "categoria": "Mondo",
       "sommario": "Il Conservatorio ‘Antonio Vivaldi’ di Alessandria ha consegnato le prime due lauree al mondo in Musiche Tradizionali – Indirizzo: Ukulele. I neolaureati, Dav..."
-    },
-    {
-      "titolo": "Vittoria per i delfini! I Paesi Bassi vietano la riproduzione in cattività e le importazioni, cosa aspetta l’Italia?",
-      "link": "https://www.greenme.it/animali/paesi-bassi-fermeranno-allevamento-delfini-cattivita/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2025/10/Delfini-1.jpg",
-      "data": "11/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Svolta nei Paesi Bassi per la tutela dei cetacei: il viceministro Silvio Erkens annuncia lo stop all'allevamento dei delfini in cattività entro 2 anni e limi..."
-    },
-    {
-      "titolo": "Il Brasile ha anche un’Amazzonia sott’acqua: mappata la più grande foresta marina tropicale del mondo, grande quasi quanto la Calabria",
-      "link": "https://www.greenme.it/ambiente/natura/il-brasile-ha-anche-unamazzonia-sottacqua-mappata-la-piu-grande-foresta-marina-tropicale-del-mondo-grande-quasi-quanto-la-calabria/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Brasile-Amazzonia-sottomarina.jpg",
-      "data": "11/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Dieci anni di ricerche hanno svelato una gigantesca foresta sommersa al largo del Brasile, preziosa per la biodiversità e il clima"
-    },
-    {
-      "titolo": "I soccorritori impiegano 3 ore per tirare fuori dal fango una mandria di bisonti: \"Il benessere degli animali è sempre una priorità\"",
-      "link": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "11/12/2026",
-      "categoria": "Animali",
-      "sommario": "Le incredibili riprese dei primi soccorritori che salvano una mandria di bisonti europei sprofondati nel fango fino alle corna sono diventate virali nella notte di lunedì. Vigili del fuoco e..."
-    },
-    {
-      "titolo": "La Terra potrebbe dover la sua esistenza a gigantesche tempeste magnetiche su stelle morenti",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "11/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Potenti tempeste magnetiche e una gigantesca eruzione sulla gigante rossa Mira hanno rivelato un meccanismo precedentemente trascurato per la diffusione degli elementi costitutivi delle..."
-    },
-    {
-      "titolo": "Temu e Shein come i negozi fisici: l’Ue vuole imporre le stesse regole di sicurezza per chi compra online",
-      "link": "https://www.greenme.it/lifestyle/sai-cosa-compri/temu-e-shein-come-i-negozi-fisici-lue-vuole-imporre-le-stesse-regole-di-sicurezza-per-chi-compra-online/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/07/passaporto-digitale-prodotti-UE.jpg",
-      "data": "11/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Stesse regole per chi vende online e per chi vende nei negozi fisici, più controlli sui prodotti che arrivano da Paesi extra Ue, passaporto digitale e maggio..."
-    },
-    {
-      "titolo": "La startup italiana che trasforma gli scarti dei cereali in piatti commestibili",
-      "link": "https://www.greenme.it/esg/economia-circolare/la-startup-italiana-che-trasforma-gli-scarti-dei-cereali-in-piatti-commestibili/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Bonfitaly.jpg",
-      "data": "11/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Dalla crusca dei cereali nascono piatti e vaschette commestibili, compostabili e senza plastica: l'innovazione di Bonfitaly premiata per l'economia circolare"
     }
   ]
 }
