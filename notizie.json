@@ -1,7 +1,16 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Sherlock Holmes NON ha MAI detto \"Elementare, mio caro Watson\"",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "Lo stomaco impiega un'ora per scomporre il latte vaccino.",
   "notizie": [
+    {
+      "titolo": "Questa rana australiana ha un superpotere nascosto che le permette di cambiare colore",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "18/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Una rana australiana a rischio di estinzione nascondeva un notevole segreto ottico: una pelle cangiante che scintilla tra il blu e il verde. La scoperta potrebbe spiegare..."
+    },
     {
       "titolo": "Poste Italiane down, impossibile accedere all’app: cosa sta succedendo?",
       "link": "https://www.greenme.it/scienza-e-tecnologia/mobile/poste-italiane-down-impossibile-accedere-allapp-cosa-sta-succedendo/",
@@ -19,15 +28,6 @@
       "data": "18/12/2026",
       "categoria": "Animali",
       "sommario": "Pablito, il cucciolo di scimmia ragno nato prematuro allo zoo di Irapuato in Messico, è già stato ribattezzato il \"Punch messicano\" per aver trovato conforto..."
-    },
-    {
-      "titolo": "I soccorritori impiegano 3 ore per tirare fuori dal fango una mandria di bisonti: \"Il benessere degli animali è sempre una priorità\"",
-      "link": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "11/12/2026",
-      "categoria": "Animali",
-      "sommario": "Le incredibili riprese dei primi soccorritori che salvano una mandria di bisonti europei sprofondati nel fango fino alle corna sono diventate virali nella notte di lunedì. Vigili del fuoco e guardie forestali..."
     },
     {
       "titolo": "Ripristino della brughiera per \"ridurre il rischio di incendi e inondazioni\"",
