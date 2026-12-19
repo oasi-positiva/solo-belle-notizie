@@ -1,6 +1,6 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "In I predatori dell'arca perduta, dietro l'arca c'è un bassorilievo raffigurante R2-D2 e C-3PO",
+  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
+  "curiosita": "In Svezia esiste la 'Fika': prendersi una pausa caffè per godersi le cose belle della vita.",
   "notizie": [
     {
       "titolo": "Questa rana australiana ha un superpotere nascosto che le permette di cambiare colore",
@@ -307,15 +307,6 @@
       "data": "13/12/2026",
       "categoria": "Mondo",
       "sommario": "Si prevede che le emissioni globali di combustibili fossili diminuiranno nel 2026, ma l'aumento delle emissioni dovute ai cambiamenti nell'uso del suolo sta spingendo le emissioni totali di anidride carbonica a livelli ancora più elevati...."
-    },
-    {
-      "titolo": "È italiano il Conservatorio che ha conferito le prime due lauree al mondo in ukulele, è quello di Alessandria",
-      "link": "https://www.greenme.it/lifestyle/arte-e-cultura/lauree-ukulele-conservatorio-alessandria/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/primi-laureati-al-mondo_ukulele-c.jpg",
-      "data": "12/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il Conservatorio ‘Antonio Vivaldi’ di Alessandria ha consegnato le prime due lauree al mondo in Musiche Tradizionali – Indirizzo: Ukulele. I neolaureati, Dav..."
     }
   ]
 }
