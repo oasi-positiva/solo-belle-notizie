@@ -1,7 +1,16 @@
 {
-  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
-  "curiosita": "In Svezia esiste la 'Fika': prendersi una pausa caffè per godersi le cose belle della vita.",
+  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
+  "curiosita": "Le arachidi crescono effettivamente sottoterra, a differenza di noci come le noci comuni, le mandorle, ecc., che crescono sugli alberi (e sono talvolta denominate \"frutta a guscio\"). Le arachidi, insieme ai fagioli e ai piselli, appartengono alla stessa famiglia di piante, le Leguminose. I legumi sono semi commestibili racchiusi in baccelli.",
   "notizie": [
+    {
+      "titolo": "Vieni con me a Trento tra l’incanto della Cattedrale, la meraviglia di Piazza Duomo e la magia dei Mercatini di Natale",
+      "link": "https://www.greenme.it/viaggi/italia/trento-mercatini-di-natale/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Trento-1-Piazza-Duomo.jpg",
+      "data": "19/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Dallo splendore di Piazza Duomo alla maestosità del Castello del Buonconsiglio: il mio viaggio alla scoperta dei tesori di Trento che sotto Natale si anima c..."
+    },
     {
       "titolo": "Questa rana australiana ha un superpotere nascosto che le permette di cambiare colore",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
