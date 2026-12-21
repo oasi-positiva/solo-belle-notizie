@@ -1,7 +1,16 @@
 {
-  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
-  "curiosita": "Gli elastici durano più a lungo se conservati in frigorifero.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "Un pesce rosso ha una memoria di tre secondi.",
   "notizie": [
+    {
+      "titolo": "Delle ossa risalenti a 45.000 anni fa rivelano che potremmo aver frainteso le diete degli antichi esseri umani",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "14/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Quasi 50.000 anni fa, gli antichi australiani cacciavano deliberatamente un'ampia varietà di animali, utilizzando sofisticate conoscenze ecologiche per prosperare in un ambiente..."
+    },
     {
       "titolo": "10 libri da regalare a Natale che vale davvero la pena leggere (e magari tenere anche per sé)",
       "link": "https://www.greenme.it/lifestyle/arte-e-cultura/dieci-libri-da-regalare-a-natale-2026-che-vale-davvero-la-pena-leggere-e-magari-tenere-anche-per-se/",
@@ -226,69 +235,6 @@
       "data": "16/12/2026",
       "categoria": "Mondo",
       "sommario": "Il telescopio spaziale Roman della NASA ha dimostrato una straordinaria capacità di bloccare oltre il 99,9999% della luce di una stella, rivelando potenzialmente pianeti lontani..."
-    },
-    {
-      "titolo": "Euclid scopre il quasar più antico mai osservato, battendo il suo stesso record: brillava quando l’Universo era appena nato",
-      "link": "https://www.greenme.it/scienza-e-tecnologia/astronomia/euclid-scopre-il-quasar-piu-antico-mai-osservato-battendo-il-suo-stesso-record-brillava-quando-luniverso-era-appena-nato/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/07/Quasar-dorato-con-campo-cosmico-in-dettaglio-1.jpg",
-      "data": "14/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Euclid e James Webb svelano il quasar più antico mai osservato, alimentato da un buco nero di 360 milioni di masse solari. Ecco cosa rivela la scoperta."
-    },
-    {
-      "titolo": "Il Consorzio RenOils, bilancio e progetti dopo dieci anni di attività",
-      "link": "https://www.rinnovabili.it/economia-circolare/riciclo/il-consorzio-renoils-bilancio-e-progetti/",
-      "fonte": "Rinnovabili.it",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "14/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il Consorzio RenOils sta andando nella giusta direzione. La sua raccolta di oli e grassi alimentari esausti coinvolge aziende della ristorazione, industrie a..."
-    },
-    {
-      "titolo": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "14/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredict..."
-    },
-    {
-      "titolo": "Scientists uncover a surprising reason why some children struggle with math",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "14/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as tw..."
-    },
-    {
-      "titolo": "Sta arrivando il solstizio d’inverno: quando vivremo il giorno più corto (e la notte più lunga) dell’anno",
-      "link": "https://www.greenme.it/scienza-e-tecnologia/astronomia/solstizio-inverno-quando-giorno-piu-corto-anno/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2022/12/solstizio-inverno.jpg",
-      "data": "14/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il solstizio d’inverno coincide col giorno più corto dell’anno, considerato un momento di luce e rinascita: nel nostro emisfero quest'anno cadrà il 21 dicembre"
-    },
-    {
-      "titolo": "180 grammi in mano, oltre 80 KG di terra e minerali alle spalle: la verità nascosta dietro ogni nuovo smartphone che compriamo",
-      "link": "https://www.greenme.it/scienza-e-tecnologia/mobile/grammi-in-mano-oltre-80-kg-di-terra-e-minerali-alle-spalle-la-verita-nascosta-dietro-ogni-nuovo-smartphone-che-compriamo/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/09/riparazione-smartphone.jpg",
-      "data": "14/12/2026",
-      "categoria": "Mondo",
-      "sommario": "L'oggetto più sostenibile non è quello riciclato, ma quello che non ricompriamo: il peso invisibile che portiamo in tasca ogni giorno"
-    },
-    {
-      "titolo": "Rubato nella notte l’albero di Natale dell’Ospedale Betania di Napoli: c’erano biglietti di auguri e incoraggiamenti di guarigione",
-      "link": "https://www.greenme.it/lifestyle/costume-e-societa/rubato-albero-natale-ospedale/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Rubato-albero-di-Natale.jpg",
-      "data": "14/12/2026",
-      "categoria": "Salute",
-      "sommario": "Furto nella notte del 13 dicembre all'Ospedale Evangelico Betania di Ponticelli: sradicato l'albero di Natale con i messaggi dei familiari. Indaga la Polizia..."
     }
   ]
 }
