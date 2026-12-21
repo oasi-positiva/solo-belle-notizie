@@ -1,7 +1,34 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "Un tedesco del XVIII secolo di nome Matthew Birchinger, noto come \"il piccolo uomo di Norimberga\", suonava quattro strumenti musicali, tra cui la cornamusa, era un esperto calligrafo ed era il prestigiatore da palcoscenico più famoso del suo tempo. Eseguiva trucchi con il bicchiere e le palline che non sono mai stati spiegati. Eppure Birchinger non aveva mani, gambe o cosce ed era alto meno di 74 centimetri.",
+  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
+  "curiosita": "A Salt Lake City, nello Utah, è in vigore una legge che vieta di portare in giro per strada un ukulele non avvolto in una custodia.",
   "notizie": [
+    {
+      "titolo": "Bollette gas 2027, ARERA prepara un taglio per i vulnerabili: chi ne ha diritto e come verificarlo in bolletta",
+      "link": "https://www.greenme.it/casa-e-giardino/casa-energia/bollette-gas-2027-arera-prepara-un-taglio-per-i-vulnerabili-chi-ne-ha-diritto-e-come-verificarlo-in-bolletta/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/caro-bollette-2.jpg",
+      "data": "21/12/2026",
+      "categoria": "Mondo",
+      "sommario": "ARERA propone di ridurre i costi commerciali del gas da aprile 2027: ecco come verificare il proprio diritto alla tutela"
+    },
+    {
+      "titolo": "Fotovoltaico, dieci anni di ZCS Azzurro tra innovazione, Made in Europe e Cybersecurity",
+      "link": "https://www.rinnovabili.it/energia/fotovoltaico/fotovoltaico-10-anni-zcs-azzurro/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Dagli inverter ai sistemi di accumulo, oltre un milione di impianti installati e una strategia di sviluppo fondata sull’integrazione tecnologica, sulla produ..."
+    },
+    {
+      "titolo": "Dalla ricotta agli smartphone: così i batteri aiutano a recuperare i metalli dai RAEE",
+      "link": "https://www.rinnovabili.it/economia-circolare/riciclo/recupero-metalli-da-raee-batteri-ricotta/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Uno studio italiano ha impiegato i cataboliti di alcuni batteri cresciuti sulla scotta della ricotta per estrarre il 90% dello stagno presente, insieme a qua..."
+    },
     {
       "titolo": "Roger è il primo scimpanzé al mondo con un pacemaker: le immagini dell’operazione senza precedenti (che potrebbe salvare molte vite)",
       "link": "https://www.greenme.it/animali/roger-pacemaker/",
