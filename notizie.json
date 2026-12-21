@@ -1,15 +1,69 @@
 {
   "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "Un pesce rosso ha una memoria di tre secondi.",
+  "curiosita": "Un tedesco del XVIII secolo di nome Matthew Birchinger, noto come \"il piccolo uomo di Norimberga\", suonava quattro strumenti musicali, tra cui la cornamusa, era un esperto calligrafo ed era il prestigiatore da palcoscenico più famoso del suo tempo. Eseguiva trucchi con il bicchiere e le palline che non sono mai stati spiegati. Eppure Birchinger non aveva mani, gambe o cosce ed era alto meno di 74 centimetri.",
   "notizie": [
     {
-      "titolo": "Delle ossa risalenti a 45.000 anni fa rivelano che potremmo aver frainteso le diete degli antichi esseri umani",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "14/12/2026",
+      "titolo": "Roger è il primo scimpanzé al mondo con un pacemaker: le immagini dell’operazione senza precedenti (che potrebbe salvare molte vite)",
+      "link": "https://www.greenme.it/animali/roger-pacemaker/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Roger-pacemaker.jpg",
+      "data": "21/12/2026",
       "categoria": "Mondo",
-      "sommario": "Quasi 50.000 anni fa, gli antichi australiani cacciavano deliberatamente un'ampia varietà di animali, utilizzando sofisticate conoscenze ecologiche per prosperare in un ambiente..."
+      "sommario": "Roger è il primo scimpanzé al mondo a ricevere un pacemaker leadless contro il blocco cardiaco completo. Ora può tornare alla sua vita di sempre all’oasi Sav..."
+    },
+    {
+      "titolo": "“AgriBari”, laboratorio a cielo aperto di Statkraft e UniBa dove agricoltura, energia e biodiversità crescono insieme",
+      "link": "https://www.rinnovabili.it/energia/fotovoltaico/impianto-agrivoltaico-sperimentale-agribari-statkraft-uniba/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Nato per testare sul campo le potenzialità dell'agrivoltaico, il progetto AgriBari\nstudia gli effetti della collocalizzazione tra produzione solare e colture..."
+    },
+    {
+      "titolo": "Un uomo autistico non verbale ricicla 1 milione di lattine e bottiglie, raccogliendo 32.000 dollari per beneficenza",
+      "link": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Società",
+      "sommario": "Un residente autistico della capitale australiana ha riciclato oltre 1 milione di bottiglie di vetro e lattine di metallo per raccogliere fondi a scopo benefico. Attraverso la sua impresa sociale..."
+    },
+    {
+      "titolo": "Uno dei più grandi buchi dell'ozono degli ultimi 50 anni si è formato sopra l'Antartide",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il buco dell'ozono dell'Antartide si è gonfiato fino a raggiungere una delle sue dimensioni maggiori in quasi mezzo secolo, spinto da un vortice polare insolitamente potente e persistente. Eppure..."
+    },
+    {
+      "titolo": "Gli scienziati scoprono un modo migliore per far brillare i materiali al buio",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "I ricercatori hanno svelato i segreti molecolari per creare materiali organici luminescenti più efficienti e duraturi senza fare affidamento su elementi delle terre rare..."
+    },
+    {
+      "titolo": "Gli scienziati scoprono un punto debole nascosto nelle \"sostanze chimiche eterne\"",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "20/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli scienziati hanno osservato reazioni chimiche precedentemente sfuggenti che rivelano come le \"sostanze chimiche eterne\" si decompongano sotto l'effetto di temperature estremamente elevate. La scoperta potrebbe svelare..."
+    },
+    {
+      "titolo": "Gli scienziati scoprono il segreto alla base delle minuscole scintille che potrebbero aver dato origine alla vita sulla Terra",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "17/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "I fisici hanno scoperto che uno strato straordinariamente sottile di molecole ambientali a base di carbonio può controllare il modo in cui la carica elettrica fluisce tra le..."
     },
     {
       "titolo": "10 libri da regalare a Natale che vale davvero la pena leggere (e magari tenere anche per sé)",
