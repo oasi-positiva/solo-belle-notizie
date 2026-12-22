@@ -1,24 +1,33 @@
 {
   "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Deborah Winger ha prestato la voce a E.T.",
+  "curiosita": "Un'ape mellifera può volare a ventiquattro chilometri all'ora.",
   "notizie": [
     {
-      "titolo": "Gli archeologi seguono i tunnel dei vecchi tombaroli fino a due tombe maya non aperte e a una grande scoperta",
+      "titolo": "Volevano farla sposare a soli 13 anni, ma lei ha detto no: la coraggiosa storia di una ragazzina che vive in Salento",
+      "link": "https://www.greenme.it/lifestyle/costume-e-societa/volevano-farla-sposare-a-soli-13-anni-ma-lei-ha-detto-no-la-coraggiosa-storia-di-una-ragazzina-che-vive-in-salento/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/child_marriage.jpg",
+      "data": "22/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Una fotografia pubblicata sui social, un matrimonio deciso dalle famiglie e un’adolescente che trova la forza di chiedere aiuto. Accade in provincia di Lecce..."
+    },
+    {
+      "titolo": "Gli archeologi seguono i tunnel dei vecchi saccheggiatori fino a due tombe maya non aperte e a una grande scoperta",
       "link": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
       "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
       "data": "15/12/2026",
       "categoria": "Scienza & Tech",
       "sommario": "Gli archeologi in Guatemala stanno osservando per la prima volta un paio di tombe maya appena scoperte e intatte che potrebbero cambiare il modo in cui vedono quell'antica..."
     },
     {
-      "titolo": "I cristalli più antichi della Terra stanno riscrivendo la storia dell'origine del nostro pianeta",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "15/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Antichi cristalli provenienti dall'Australia occidentale hanno rivelato prove convincenti del fatto che la Terra potrebbe aver formato i continenti e riciclato la sua crosta per oltre 4 miliardi..."
+      "titolo": "\"Risposta straordinaria\" mentre l'ente di beneficenza raccoglie 13 milioni di sterline per salvare la tenuta storica",
+      "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "22/12/2026",
+      "categoria": "Società",
+      "sommario": "La Woodland Trust si è impegnata a \"proteggere e restaurare\" la storica tenuta di Nannau, a Eryri, nel Galles settentrionale."
     },
     {
       "titolo": "Bollette gas 2027, ARERA prepara un taglio per i vulnerabili: chi ne ha diritto e come verificarlo in bolletta",
