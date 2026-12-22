@@ -1,7 +1,25 @@
 {
   "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "A Salt Lake City, nello Utah, è in vigore una legge che vieta di portare in giro per strada un ukulele non avvolto in una custodia.",
+  "curiosita": "Deborah Winger ha prestato la voce a E.T.",
   "notizie": [
+    {
+      "titolo": "Gli archeologi seguono i tunnel dei vecchi tombaroli fino a due tombe maya non aperte e a una grande scoperta",
+      "link": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "15/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli archeologi in Guatemala stanno osservando per la prima volta un paio di tombe maya appena scoperte e intatte che potrebbero cambiare il modo in cui vedono quell'antica..."
+    },
+    {
+      "titolo": "I cristalli più antichi della Terra stanno riscrivendo la storia dell'origine del nostro pianeta",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "15/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Antichi cristalli provenienti dall'Australia occidentale hanno rivelato prove convincenti del fatto che la Terra potrebbe aver formato i continenti e riciclato la sua crosta per oltre 4 miliardi..."
+    },
     {
       "titolo": "Bollette gas 2027, ARERA prepara un taglio per i vulnerabili: chi ne ha diritto e come verificarlo in bolletta",
       "link": "https://www.greenme.it/casa-e-giardino/casa-energia/bollette-gas-2027-arera-prepara-un-taglio-per-i-vulnerabili-chi-ne-ha-diritto-e-come-verificarlo-in-bolletta/",
@@ -280,33 +298,6 @@
       "data": "16/12/2026",
       "categoria": "Mondo",
       "sommario": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions."
-    },
-    {
-      "titolo": "Attrice si tuffa in un fiume pieno di coccodrilli per salvare un cane caduto nelle acque torbide: il gesto d’amore di Jonalyn Saxer",
-      "link": "https://www.greenme.it/pet/cani/attrice-si-tuffa-fiume-salva-cane/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Salva-cane.jpg",
-      "data": "15/12/2026",
-      "categoria": "Animali",
-      "sommario": "Jonalyn Saxer, attrice del musical Mean Girls, si è tuffata nel fiume Melaka a Malacca in Malesia e ha salvato un cane precipitato da un balcone al secondo p..."
-    },
-    {
-      "titolo": "Gli archeologi seguono i tunnel dei vecchi saccheggiatori fino a due tombe maya non aperte e a una grande scoperta",
-      "link": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "15/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli archeologi in Guatemala stanno osservando per la prima volta un paio di tombe maya appena scoperte e intatte che potrebbero cambiare il modo in cui vedono quell'antica..."
-    },
-    {
-      "titolo": "I cristalli più antichi della Terra stanno riscrivendo la storia dell'origine del nostro pianeta",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "15/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Antichi cristalli provenienti dall'Australia occidentale hanno rivelato prove convincenti del fatto che la Terra potrebbe aver formato i continenti e riciclato la sua crosta per oltre 4 miliardi..."
     },
     {
       "titolo": "Il telescopio spaziale Roman della NASA \"spegne\" una stella in uno straordinario passo avanti tecnologico",
