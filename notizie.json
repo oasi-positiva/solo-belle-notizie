@@ -1,7 +1,34 @@
 {
-  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Un'ape mellifera può volare a ventiquattro chilometri all'ora.",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "Negli ultimi 3.500 anni, ci sono stati circa 230 anni di pace in tutto il mondo civilizzato.",
   "notizie": [
+    {
+      "titolo": "Le antiche foreste inghiottite dall'oceano sono diventate \"scogliere di torba\" brulicanti di vita marina",
+      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "22/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Antiche foreste cresciute sulla costa del Mozambico migliaia di anni fa sono state ritrovate sotto il mare, dove ora brulicano di vita marina a..."
+    },
+    {
+      "titolo": "Aumentare la produzione di una proteina aiuta il cervello a eliminare le proprie placche dell'Alzheimer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati hanno scoperto un meccanismo naturale di pulizia del cervello che rimuove le placche esistenti correlate all'Alzheimer e preserva le funzioni cognitive nei topi. Il..."
+    },
+    {
+      "titolo": "Questo computer alimentato da batteri diventa più potente man mano che cresce",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "22/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli sciotifici hanno creato un computer vivente che utilizza batteri che si moltiplicano rapidamente per esplorare contemporaneamente innumerevoli possibilità matematiche, richiedendo..."
+    },
     {
       "titolo": "Volevano farla sposare a soli 13 anni, ma lei ha detto no: la coraggiosa storia di una ragazzina che vive in Salento",
       "link": "https://www.greenme.it/lifestyle/costume-e-societa/volevano-farla-sposare-a-soli-13-anni-ma-lei-ha-detto-no-la-coraggiosa-storia-di-una-ragazzina-che-vive-in-salento/",
@@ -10,15 +37,6 @@
       "data": "22/12/2026",
       "categoria": "Mondo",
       "sommario": "Una fotografia pubblicata sui social, un matrimonio deciso dalle famiglie e un’adolescente che trova la forza di chiedere aiuto. Accade in provincia di Lecce..."
-    },
-    {
-      "titolo": "Gli archeologi seguono i tunnel dei vecchi saccheggiatori fino a due tombe maya non aperte e a una grande scoperta",
-      "link": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "15/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli archeologi in Guatemala stanno osservando per la prima volta un paio di tombe maya appena scoperte e intatte che potrebbero cambiare il modo in cui vedono quell'antica..."
     },
     {
       "titolo": "\"Risposta straordinaria\" mentre l'ente di beneficenza raccoglie 13 milioni di sterline per salvare la tenuta storica",
