@@ -1,24 +1,42 @@
 {
-  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Se hai tre quarti di dollaro, quattro monetine da dieci centesimi e quattro centesimi, hai 1,19 dollari, la somma più alta in monete senza poter dare il resto per un dollaro.",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "Walt Disney detiene il record mondiale per il maggior numero di Oscar vinti da una sola persona: ha vinto venti statuette e altri dodici tra targhe e certificati.",
   "notizie": [
     {
-      "titolo": "Un ranch dell'Outback australiano diventerà un'enorme riserva naturale grazie alla donazione di una famiglia britannica",
-      "link": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "16/12/2026",
+      "titolo": "La grande beffa della Legge di Bilancio 2027: milioni alla pesca e agli allevamenti, ma niente fondi per ambiente e benessere animale",
+      "link": "https://www.greenme.it/ambiente/la-grande-beffa-della-legge-di-bilancio-2027-milioni-alla-pesca-e-agli-allevamenti-ma-niente-fondi-per-ambiente-e-benessere-animale/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/legge_bilancio_allevamenti.jpg",
+      "data": "23/12/2026",
       "categoria": "Animali",
-      "sommario": "Un ex ranch dell'outback, brulicante di specie selvatiche a rischio di estinzione, sta per essere trasformato in un'ampia riserva naturale. La trasformazione è stata resa possibile grazie alla..."
+      "sommario": "Dagli aiuti per le spese veterinarie degli anziani in difficoltà al mancato rifinanziamento del fondo per eliminare le gabbie negli allevamenti, fino alla tu..."
     },
     {
-      "titolo": "Una scoperta di 146.000 anni fa rivela il genio nascosto degli antichi esseri umani",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "16/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli scienziati hanno scoperto che sofisticati strumenti in pietra nella Cina centrale risalgono a 146.000 anni fa, rivelando capacità tecnologiche inaspettatamente avanzate..."
+      "titolo": "Visit Emilia ottiene la certificazione GSTC per il turismo",
+      "link": "https://www.greenme.it/esg/visit-emilia-ottiene-la-certificazione-gstc-per-il-turismo/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Visit-Emilia-Trebbia-PC.jpg",
+      "data": "23/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Visit Emilia, che riunisce Parma, Piacenza e Reggio Emilia, ha ricevuto la certificazione GSTC per il turismo sostenibile. Con 8.324 km² è la destinazione ce..."
+    },
+    {
+      "titolo": "Cagnolino rimane con la testa incastrata in un muro: guarda l’emozionante (e delicatissimo) salvataggio dei Vigili del Fuoco a Phoenix",
+      "link": "https://www.greenme.it/pet/cani/cucciolo-testa-incastrata-muro/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Cucciolo-nel-muro.jpg",
+      "data": "23/12/2026",
+      "categoria": "Mondo",
+      "sommario": "In Arizona il Phoenix Fire Department libera un cucciolo rimasto con la testa incastrata in un muro di cemento: un intervento delicatissimo che si è concluso..."
+    },
+    {
+      "titolo": "È nato un raro (e tenerissimo) cucciolo di giraffa Masai: lo zoo festeggia, ma il suo habitat naturale è dall’altra parte del mondo",
+      "link": "https://www.greenme.it/animali/e-nato-un-raro-e-tenerissimo-cucciolo-di-giraffa-masai-lo-zoo-festeggia-ma-il-suo-habitat-naturale-e-dallaltra-parte-del-mondo/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/giraffa-zootampa.jpg",
+      "data": "23/12/2026",
+      "categoria": "Animali",
+      "sommario": "Lo ZooTampa celebra la nascita del suo primo cucciolo di giraffa Masai. Ma dietro le immagini tenere del piccolo c'è una triste realtà: lo attende una vita i..."
     },
     {
       "titolo": "SpaceX completa il primo recupero completo del razzo Starship",
