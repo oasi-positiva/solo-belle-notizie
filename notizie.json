@@ -1,7 +1,43 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Denver, in Colorado, rivendica l'invenzione del cheeseburger.",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "Le lontre di mare si tengono per mano mentre dormono per non separarsi.",
   "notizie": [
+    {
+      "titolo": "Dagli scarti della liquirizia calabrese nasce l’invenzione italiana che potrebbe far durare più a lungo il nostro cibo",
+      "link": "https://www.greenme.it/esg/economia-circolare/dagli-scarti-della-liquirizia-calabrese-nasce-linvenzione-italiana-che-potrebbe-far-durare-piu-a-lungo-il-nostro-cibo/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/liquirizia-packaging.jpg",
+      "data": "24/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Alkelux conquista il secondo posto al Premio Sviluppo Sostenibile 2026 grazie a un additivo antimicrobico ricavato dagli scarti della liquirizia"
+    },
+    {
+      "titolo": "Come piegare i tovaglioli per Natale: 10 idee facili e scenografiche per la tavola delle feste (VIDEO)",
+      "link": "https://www.greenme.it/casa-e-giardino/accessori-e-decorazioni/piegare-tovaglioli-natale/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2017/12/tovaglioli.jpg",
+      "data": "24/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Dall'albero di Natale alla stella, dal fiocco allo stivale dell'elfo: 10 idee facili e originali per piegare i tovaglioli di stoffa e rendere speciale la tav..."
+    },
+    {
+      "titolo": "La Vigilia di Natale è la notte in cui gli animali parlano (ma guai ad ascoltarli di nascosto), conosci l’antica leggenda?",
+      "link": "https://www.greenme.it/animali/vigilia-di-natale-la-notte-in-cui-gli-animali-parlano-laffascinante-leggenda-che-ha-anche-un-fondo-di-verita/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2025/12/cervo.jpg",
+      "data": "24/12/2026",
+      "categoria": "Animali",
+      "sommario": "Gli animali parlano la notte di Natale? Tra antiche leggende e nuove scoperte scientifiche, un viaggio emozionante per riscoprire la voce della Natura e il v..."
+    },
+    {
+      "titolo": "Scientists discover a surprisingly human trait in baboons",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "24/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning in..."
+    },
     {
       "titolo": "Squishy, attenzione ai giocattoli del momento: bloccati oltre 1,3 milioni di prodotti non sicuri nel Regno Unito",
       "link": "https://www.greenme.it/lifestyle/sai-cosa-compri/squishy-attenzione-ai-giocattoli-del-momento-bloccati-oltre-13-milioni-di-prodotti-non-sicuri-nel-regno-unito/",
