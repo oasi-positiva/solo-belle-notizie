@@ -1,42 +1,24 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "I koala non bevono mai acqua. Assumono i liquidi dalle foglie di eucalipto che mangiano.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "Denver, in Colorado, rivendica l'invenzione del cheeseburger.",
   "notizie": [
     {
-      "titolo": "La \"Cappella Sistina delle Ande\" e i suoi sontuosi affreschi riaprono dopo anni di restauro",
-      "link": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "17/12/2026",
+      "titolo": "Squishy, attenzione ai giocattoli del momento: bloccati oltre 1,3 milioni di prodotti non sicuri nel Regno Unito",
+      "link": "https://www.greenme.it/lifestyle/sai-cosa-compri/squishy-attenzione-ai-giocattoli-del-momento-bloccati-oltre-13-milioni-di-prodotti-non-sicuri-nel-regno-unito/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/08/ravioli-squishy-giocattolo.jpg",
+      "data": "24/12/2026",
       "categoria": "Mondo",
-      "sommario": "Una chiesa del XVII secolo decorata con spettacolari affreschi raffiguranti scene bibliche inframmezzate da immagini della cultura indigena andina è stata riaperta in Bolivia dopo un lungo..."
+      "sommario": "Sono amatissimi dai bambini, ma gli squishy possono nascondere rischi per la salute. Nel Regno Unito sono stati bloccati oltre 1,3 milioni di questi giocatto..."
     },
     {
-      "titolo": "Gli scienziati scoprono il segreto alla base delle minuscole scintille che potrebbero aver dato origine alla vita sulla Terra",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "17/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "I fisici hanno scoperto che uno strato straordinariamente sottile di molecole ambientali a base di carbonio può controllare il modo in cui la carica elettrica fluisce tra le..."
-    },
-    {
-      "titolo": "Gli antichi \"vermi pene\" custodiscono segreti genetici risalenti agli albori della vita animale",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "17/12/2026",
-      "categoria": "Animali",
-      "sommario": "Antichi vermi marini con genomi straordinariamente ben conservati stanno aiutando gli scienziati a svelare i segreti dell'evoluzione animale risalenti a 540 milioni di anni fa..."
-    },
-    {
-      "titolo": "Addio plastica? Gli scienziati coltivano un supermateriale che rivaleggia con il metallo in termini di resistenza",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "17/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli scienziati hanno modificato geneticamente dei batteri per far crescere materiali biodegradabili che sono resistenti quanto alcuni metalli, ma rimangono flessibili, trasparenti e pieghevoli. Il..."
+      "titolo": "Droni che seminano 300 “bombe di semi” al minuto per riforestare l’Amazzonia: è davvero una buona idea?",
+      "link": "https://www.greenme.it/ambiente/droni-che-seminano-300-bombe-di-semi-al-minuto-per-riforestare-lamazzonia-e-davvero-una-buona-idea/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Progetto-senza-titolo-11.jpg",
+      "data": "24/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Un ex ingegnere della NASA ha sviluppato un sistema per lanciare migliaia di palline di semi sui terreni devastati dalle miniere d’oro. Le prime esperienze s..."
     },
     {
       "titolo": "Fusione nucleare, la Francia stabilisce un nuovo record mondiale: quanto siamo vicini alla svolta?",
