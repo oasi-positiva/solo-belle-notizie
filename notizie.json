@@ -1,15 +1,33 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "In Cina, ogni anno vengono fumate 1.800 sigarette a persona.",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "Il fratello di John Wilkes Booth una volta salvò la vita al figlio di Abraham Lincoln.",
   "notizie": [
     {
-      "titolo": "Questa rana australiana ha un superpotere nascosto che le permette di cambiare colore",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "18/12/2026",
+      "titolo": "Siamo stati a Bolzano a visitare i Mercatini di Natale più grandi d’Italia: oltre 100 casette in legno trasformano il centro storico",
+      "link": "https://www.greenme.it/viaggi/italia/bolzano-visitare-mercatini-di-natale/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Bolzano-1-duomo-e-mercatini-copertina.jpg",
+      "data": "25/12/2026",
       "categoria": "Mondo",
-      "sommario": "Una rana australiana in via di estinzione nascondeva un notevole segreto ottico: una pelle cangiante che luccica tra il blu e il verde. La scoperta potrebbe spiegare..."
+      "sommario": "Siamo stati a Bolzano tra Piazza Walther, il Duomo, Via dei Portici e Piazza delle Erbe alla scoperta dei Mercatini di Natale più grandi d'Italia, aperti fin..."
+    },
+    {
+      "titolo": "Mobili in cartone: perché arredare con questo materiale può fare bene all’ambiente",
+      "link": "https://www.greenme.it/casa-e-giardino/arredamento/mobili-in-cartone-perche-arredare-con-questo-materiale-puo-fare-bene-allambiente/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/mobili-di-cartone.jpg",
+      "data": "25/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Chi l'ha detto che il cartone serve solo a riempire scatoloni e imballare pacchi? Oggi questo materiale si trasforma in librerie, scrivanie, sedute e persino..."
+    },
+    {
+      "titolo": "Questi sono i dolci di Natale che si preparano nel Sud Italia e nelle isole: quanti ne conosci?",
+      "link": "https://www.greenme.it/salute-e-alimentazione/ricette/dolci-natale-sud-italia-isole/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/mappa-dolci-di-natale-sud-italia.jpg",
+      "data": "25/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Andiamo alla scoperta dei dolci natalizi del Mezzogiorno, regione per regione, tra specialità famose e antiche ricette che ancora oggi si tramandano nelle cu..."
     },
     {
       "titolo": "Dagli scarti della liquirizia calabrese nasce l’invenzione italiana che potrebbe far durare più a lungo il nostro cibo",
