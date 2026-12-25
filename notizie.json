@@ -1,7 +1,16 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "Le lontre di mare si tengono per mano mentre dormono per non separarsi.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "In Cina, ogni anno vengono fumate 1.800 sigarette a persona.",
   "notizie": [
+    {
+      "titolo": "Questa rana australiana ha un superpotere nascosto che le permette di cambiare colore",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "18/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Una rana australiana in via di estinzione nascondeva un notevole segreto ottico: una pelle cangiante che luccica tra il blu e il verde. La scoperta potrebbe spiegare..."
+    },
     {
       "titolo": "Dagli scarti della liquirizia calabrese nasce l’invenzione italiana che potrebbe far durare più a lungo il nostro cibo",
       "link": "https://www.greenme.it/esg/economia-circolare/dagli-scarti-della-liquirizia-calabrese-nasce-linvenzione-italiana-che-potrebbe-far-durare-piu-a-lungo-il-nostro-cibo/",
@@ -271,42 +280,6 @@
       "data": "19/12/2026",
       "categoria": "Mondo",
       "sommario": "Dallo splendore di Piazza Duomo alla maestosità del Castello del Buonconsiglio: il mio viaggio alla scoperta dei tesori di Trento che sotto Natale si anima c..."
-    },
-    {
-      "titolo": "Questa rana australiana ha un superpotere nascosto che le permette di cambiare colore",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "18/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Una rana australiana a rischio di estinzione nascondeva un notevole segreto ottico: una pelle cangiante che scintilla tra il blu e il verde. La scoperta potrebbe spiegare..."
-    },
-    {
-      "titolo": "Poste Italiane down, impossibile accedere all’app: cosa sta succedendo?",
-      "link": "https://www.greenme.it/scienza-e-tecnologia/mobile/poste-italiane-down-impossibile-accedere-allapp-cosa-sta-succedendo/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/01/poste-italiane-down.jpg",
-      "data": "18/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Avete provato più volte ad accedere all’app di Poste Italiane senza successo? Da questa mattina molti utenti lamentano lo stesso problema. Cosa sappiamo sul ..."
-    },
-    {
-      "titolo": "Pablito, il cucciolo di scimmia che ha trovato conforto in un peluche ribattezzato il “Punch messicano”: vivrà la sua stessa vita in gabbia",
-      "link": "https://www.greenme.it/animali/pablito-cucciolo-scimmia-peluche/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Pablito-nuovo-Punch.jpg",
-      "data": "18/12/2026",
-      "categoria": "Animali",
-      "sommario": "Pablito, il cucciolo di scimmia ragno nato prematuro allo zoo di Irapuato in Messico, è già stato ribattezzato il \"Punch messicano\" per aver trovato conforto..."
-    },
-    {
-      "titolo": "Ripristino della brughiera per \"ridurre il rischio di incendi e inondazioni\"",
-      "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "18/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli interventi mirano a trattenere l'acqua nel paesaggio, catturare il carbonio e aumentare la vegetazione e la biodiversità."
     }
   ]
 }
