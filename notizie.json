@@ -1,7 +1,25 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "Nella Francia medievale, le mogli infedeli venivano costrette a inseguire una gallina per la città nude.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "Sapevi che le mucche hanno migliori amiche e si rilassano quando sono vicine?",
   "notizie": [
+    {
+      "titolo": "Il miracolo dell’Orinoco: 19 giganteschi coccodrilli tornano in libertà dopo essere arrivati sull’orlo dell’estinzione",
+      "link": "https://www.greenme.it/animali/animali-selvatici/colombia-19-coccodrilli-tornano-in-liberta/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/coccodrillo-Orinoco.jpg",
+      "data": "26/12/2026",
+      "categoria": "Mondo",
+      "sommario": "La Colombia ha liberato nell'Orinoco 19 grandi coccodrilli adulti, specie vicina all'estinzione per la caccia alla pelle. È la prima reintroduzione di esempl..."
+    },
+    {
+      "titolo": "L'intelligenza artificiale potrebbe aver risolto uno dei più grandi misteri della matematica, ma nessun essere umano ne comprende la dimostrazione",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "26/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Dopo oltre 165 anni, uno dei problemi irrisolti più famosi della matematica potrebbe finalmente aver trovato una soluzione. Il matematico Levent Alpöge ha utilizzato l'intelligenza artificiale per produrre..."
+    },
     {
       "titolo": "Siamo stati a Bolzano a visitare i Mercatini di Natale più grandi d’Italia: oltre 100 casette in legno trasformano il centro storico",
       "link": "https://www.greenme.it/viaggi/italia/bolzano-visitare-mercatini-di-natale/",
