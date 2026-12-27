@@ -1,7 +1,16 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Sapevi che le mucche hanno migliori amiche e si rilassano quando sono vicine?",
+  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "curiosita": "Una persona su dieci vive su un'isola.",
   "notizie": [
+    {
+      "titolo": "Gli scienziati scoprono un punto debole nascosto nelle \"sostanze chimiche eterne\"",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "20/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli scienziati hanno osservato reazioni chimiche finora sfuggenti che rivelano come le \"sostanze chimiche eterne\" si decompongano sotto l'effetto di temperature estremamente elevate. La scoperta potrebbe svelare..."
+    },
     {
       "titolo": "Il miracolo dell’Orinoco: 19 giganteschi coccodrilli tornano in libertà dopo essere arrivati sull’orlo dell’estinzione",
       "link": "https://www.greenme.it/animali/animali-selvatici/colombia-19-coccodrilli-tornano-in-liberta/",
@@ -289,15 +298,6 @@
       "data": "21/12/2026",
       "categoria": "Scienza & Tech",
       "sommario": "I ricercatori hanno svelato i segreti molecolari per creare materiali organici luminescenti più efficienti e duraturi senza fare affidamento su elementi delle terre rare..."
-    },
-    {
-      "titolo": "Gli scienziati scoprono un punto debole nascosto nelle \"sostanze chimiche eterne\"",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "20/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Gli scienziati hanno osservato reazioni chimiche precedentemente sfuggenti che rivelano come le \"sostanze chimiche eterne\" si decompongano sotto l'effetto di temperature estremamente elevate. La scoperta potrebbe svelare..."
     }
   ]
 }
