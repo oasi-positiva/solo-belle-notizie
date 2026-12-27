@@ -1,7 +1,16 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
-  "curiosita": "Una persona su dieci vive su un'isola.",
+  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
+  "curiosita": "Le persone intelligenti hanno più zinco e rame nei capelli.",
   "notizie": [
+    {
+      "titolo": "Turismo rigenerativo: 10 luoghi in Italia e nel mondo dove andare in vacanza aiuta a far rinascere il territorio",
+      "link": "https://www.greenme.it/viaggi/turismo-rigenerativo-10-luoghi-in-italia-e-nel-mondo-dove-andare-in-vacanza-aiuta-a-far-rinascere-il-territorio/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/turismo-rigenerativo.jpg",
+      "data": "27/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Cos'è il turismo rigenerativo? Scopri 10 esperienze, di cui 5 in Italia, dove le vacanze contribuiscono alla tutela della natura e alla rinascita delle comun..."
+    },
     {
       "titolo": "Gli scienziati scoprono un punto debole nascosto nelle \"sostanze chimiche eterne\"",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
@@ -9,7 +18,16 @@
       "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
       "data": "20/12/2026",
       "categoria": "Scienza & Tech",
-      "sommario": "Gli scienziati hanno osservato reazioni chimiche finora sfuggenti che rivelano come le \"sostanze chimiche eterne\" si decompongano sotto l'effetto di temperature estremamente elevate. La scoperta potrebbe svelare..."
+      "sommario": "Gli scienziati hanno osservato reazioni chimiche finora sfuggenti che rivelano come le \"sostanze chimiche perenni\" si decompongano sotto l'effetto di temperature estremamente elevate. La scoperta potrebbe svelare..."
+    },
+    {
+      "titolo": "Il nuovo programma dell'isola di Man potrebbe pagare i proprietari terrieri per aiutare la natura",
+      "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "27/12/2026",
+      "categoria": "Animali",
+      "sommario": "Le norme proposte consentirebbero ai progetti di ripristino di generare crediti di carbonio che potrebbero essere venduti alle imprese."
     },
     {
       "titolo": "Il miracolo dell’Orinoco: 19 giganteschi coccodrilli tornano in libertà dopo essere arrivati sull’orlo dell’estinzione",
