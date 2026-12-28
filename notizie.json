@@ -1,7 +1,43 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Il vero nome di Bob Dylan è Robert Zimmerman.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "Nel 1992, 5.840 persone con lesioni correlate ai cuscini sono state ricoverate nei pronto soccorso statunitensi.",
   "notizie": [
+    {
+      "titolo": "Enrico Mentana presenta il cagnolino Miele, il “regalo” della redazione del TgLa7: ma quando capiremo che un cucciolo non è un oggetto?",
+      "link": "https://www.greenme.it/pet/cani/enrico-mentana-miele/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Mentana-cane.jpg",
+      "data": "28/12/2026",
+      "categoria": "Animali",
+      "sommario": "Enrico Mentana presenta sui social Miele, Cavalier King Charles Spaniel regalato dalla redazione del TgLa7. Un gesto che riapre il nodo etico sui cani d'alle..."
+    },
+    {
+      "titolo": "Turbine eoliche classificate come RAEE: la nuova norma UE sul riciclo",
+      "link": "https://www.rinnovabili.it/energia/eolico/turbine-eoliche-raee-norma-ue/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "28/12/2026",
+      "categoria": "Società",
+      "sommario": "Con la nuova proposta di regolamento, la Commissione Europea vuole estendere la normativa sui rifiuti elettronici agli aerogeneratori per recuperare terre ra..."
+    },
+    {
+      "titolo": "La Grande Muraglia Verde della Cina trasforma il deserto del Taklamakan in un pozzo di assorbimento del carbonio in espansione",
+      "link": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
+      "fonte": "Optimist Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "28/12/2026",
+      "categoria": "Mondo",
+      "sommario": "DALLA REDAZIONE DI THE OPTIMIST DAILY Benvenuti al Best of 2026, che inizia con le storie a cui i nostri lettori sono tornati più volte quest'anno: quelle su..."
+    },
+    {
+      "titolo": "L'ecosistema desertico del Messico si sta riprendendo mesi dopo la reintroduzione dei bisonti",
+      "link": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
+      "fonte": "Optimist Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "28/12/2026",
+      "categoria": "Mondo",
+      "sommario": "DALLA REDAZIONE DI THE OPTIMIST DAILY Benvenuti al Best of 2026, che inizia con le storie a cui i nostri lettori sono tornati più volte quest'anno: quelle su..."
+    },
     {
       "titolo": "Scene di vita reale tratte da Love Actually: famiglie che si riuniscono in aeroporto, tornando a casa per Natale",
       "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
@@ -10,33 +46,6 @@
       "data": "27/12/2026",
       "categoria": "Mondo",
       "sommario": "Foto commoventi ritraggono familiari e amici che si riuniscono per Natale negli aeroporti, tra cui l'aeroporto londinese di Heathrow. Ognuna di esse ha creato una scena che ricorda le festività del 2003..."
-    },
-    {
-      "titolo": "Un uomo autistico non verbale ricicla 1 milione di lattine e bottiglie, raccogliendo 32.000 dollari per beneficenza",
-      "link": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Società",
-      "sommario": "Un residente autistico della capitale australiana ha riciclato oltre 1 milione di bottiglie di vetro e lattine di metallo per raccogliere fondi a scopo benefico. Attraverso la sua impresa sociale..."
-    },
-    {
-      "titolo": "Aumentare la presenza di una proteina aiuta il cervello a eliminare le proprie placche dell'Alzheimer",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati hanno scoperto un meccanismo naturale di pulizia del cervello che rimuove le placche esistenti correlate alla malattia di Alzheimer e preserva le funzioni cognitive nei topi. Il..."
-    },
-    {
-      "titolo": "Uno dei più grandi buchi dell'ozono degli ultimi 50 anni si è formato sopra l'Antartide",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il buco dell'ozono dell'Antartide si è gonfiato fino a raggiungere una delle sue dimensioni maggiori in quasi mezzo secolo, spinto da un vortice polare insolitamente potente e persistente. Eppure..."
     },
     {
       "titolo": "Turismo rigenerativo: 10 luoghi in Italia e nel mondo dove andare in vacanza aiuta a far rinascere il territorio",
