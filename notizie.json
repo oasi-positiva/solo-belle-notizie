@@ -1,7 +1,43 @@
 {
   "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Il nome Wendy è stato inventato per il libro Peter Pan. Prima di allora non esisteva alcuna Wendy registrata.",
+  "curiosita": "Il vero nome di Bob Dylan è Robert Zimmerman.",
   "notizie": [
+    {
+      "titolo": "Scene di vita reale tratte da Love Actually: famiglie che si riuniscono in aeroporto, tornando a casa per Natale",
+      "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "27/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Foto commoventi ritraggono familiari e amici che si riuniscono per Natale negli aeroporti, tra cui l'aeroporto londinese di Heathrow. Ognuna di esse ha creato una scena che ricorda le festività del 2003..."
+    },
+    {
+      "titolo": "Un uomo autistico non verbale ricicla 1 milione di lattine e bottiglie, raccogliendo 32.000 dollari per beneficenza",
+      "link": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Società",
+      "sommario": "Un residente autistico della capitale australiana ha riciclato oltre 1 milione di bottiglie di vetro e lattine di metallo per raccogliere fondi a scopo benefico. Attraverso la sua impresa sociale..."
+    },
+    {
+      "titolo": "Aumentare la presenza di una proteina aiuta il cervello a eliminare le proprie placche dell'Alzheimer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati hanno scoperto un meccanismo naturale di pulizia del cervello che rimuove le placche esistenti correlate alla malattia di Alzheimer e preserva le funzioni cognitive nei topi. Il..."
+    },
+    {
+      "titolo": "Uno dei più grandi buchi dell'ozono degli ultimi 50 anni si è formato sopra l'Antartide",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "21/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il buco dell'ozono dell'Antartide si è gonfiato fino a raggiungere una delle sue dimensioni maggiori in quasi mezzo secolo, spinto da un vortice polare insolitamente potente e persistente. Eppure..."
+    },
     {
       "titolo": "Turismo rigenerativo: 10 luoghi in Italia e nel mondo dove andare in vacanza aiuta a far rinascere il territorio",
       "link": "https://www.greenme.it/viaggi/turismo-rigenerativo-10-luoghi-in-italia-e-nel-mondo-dove-andare-in-vacanza-aiuta-a-far-rinascere-il-territorio/",
@@ -201,15 +237,6 @@
       "sommario": "Antiche foreste cresciute sulla costa del Mozambico migliaia di anni fa sono state ritrovate sotto il mare, dove ora brulicano di vita marina a..."
     },
     {
-      "titolo": "Aumentare la produzione di una proteina aiuta il cervello a eliminare le proprie placche dell'Alzheimer",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati hanno scoperto un meccanismo naturale di pulizia del cervello che rimuove le placche esistenti correlate all'Alzheimer e preserva le funzioni cognitive nei topi. Il..."
-    },
-    {
       "titolo": "Questo computer alimentato da batteri diventa più potente man mano che cresce",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
       "fonte": "Science Daily",
@@ -235,78 +262,6 @@
       "data": "22/12/2026",
       "categoria": "Società",
       "sommario": "La Woodland Trust si è impegnata a \"proteggere e restaurare\" la storica tenuta di Nannau, a Eryri, nel Galles settentrionale."
-    },
-    {
-      "titolo": "Bollette gas 2027, ARERA prepara un taglio per i vulnerabili: chi ne ha diritto e come verificarlo in bolletta",
-      "link": "https://www.greenme.it/casa-e-giardino/casa-energia/bollette-gas-2027-arera-prepara-un-taglio-per-i-vulnerabili-chi-ne-ha-diritto-e-come-verificarlo-in-bolletta/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/caro-bollette-2.jpg",
-      "data": "21/12/2026",
-      "categoria": "Mondo",
-      "sommario": "ARERA propone di ridurre i costi commerciali del gas da aprile 2027: ecco come verificare il proprio diritto alla tutela"
-    },
-    {
-      "titolo": "Fotovoltaico, dieci anni di ZCS Azzurro tra innovazione, Made in Europe e Cybersecurity",
-      "link": "https://www.rinnovabili.it/energia/fotovoltaico/fotovoltaico-10-anni-zcs-azzurro/",
-      "fonte": "Rinnovabili.it",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Dagli inverter ai sistemi di accumulo, oltre un milione di impianti installati e una strategia di sviluppo fondata sull’integrazione tecnologica, sulla produ..."
-    },
-    {
-      "titolo": "Dalla ricotta agli smartphone: così i batteri aiutano a recuperare i metalli dai RAEE",
-      "link": "https://www.rinnovabili.it/economia-circolare/riciclo/recupero-metalli-da-raee-batteri-ricotta/",
-      "fonte": "Rinnovabili.it",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Uno studio italiano ha impiegato i cataboliti di alcuni batteri cresciuti sulla scotta della ricotta per estrarre il 90% dello stagno presente, insieme a qua..."
-    },
-    {
-      "titolo": "Roger è il primo scimpanzé al mondo con un pacemaker: le immagini dell’operazione senza precedenti (che potrebbe salvare molte vite)",
-      "link": "https://www.greenme.it/animali/roger-pacemaker/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Roger-pacemaker.jpg",
-      "data": "21/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Roger è il primo scimpanzé al mondo a ricevere un pacemaker leadless contro il blocco cardiaco completo. Ora può tornare alla sua vita di sempre all’oasi Sav..."
-    },
-    {
-      "titolo": "“AgriBari”, laboratorio a cielo aperto di Statkraft e UniBa dove agricoltura, energia e biodiversità crescono insieme",
-      "link": "https://www.rinnovabili.it/energia/fotovoltaico/impianto-agrivoltaico-sperimentale-agribari-statkraft-uniba/",
-      "fonte": "Rinnovabili.it",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Nato per testare sul campo le potenzialità dell'agrivoltaico, il progetto AgriBari\nstudia gli effetti della collocalizzazione tra produzione solare e colture..."
-    },
-    {
-      "titolo": "Un uomo autistico non verbale ricicla 1 milione di lattine e bottiglie, raccogliendo 32.000 dollari per beneficenza",
-      "link": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Società",
-      "sommario": "Un residente autistico della capitale australiana ha riciclato oltre 1 milione di bottiglie di vetro e lattine di metallo per raccogliere fondi a scopo benefico. Attraverso la sua impresa sociale..."
-    },
-    {
-      "titolo": "Uno dei più grandi buchi dell'ozono degli ultimi 50 anni si è formato sopra l'Antartide",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il buco dell'ozono dell'Antartide si è gonfiato fino a raggiungere una delle sue dimensioni maggiori in quasi mezzo secolo, spinto da un vortice polare insolitamente potente e persistente. Eppure..."
-    },
-    {
-      "titolo": "Gli scienziati scoprono un modo migliore per far brillare i materiali al buio",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "21/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "I ricercatori hanno svelato i segreti molecolari per creare materiali organici luminescenti più efficienti e duraturi senza fare affidamento su elementi delle terre rare..."
     }
   ]
 }
