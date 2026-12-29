@@ -1,7 +1,70 @@
 {
-  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
-  "curiosita": "La salsa Worcestershire è essenzialmente un ketchup alle acciughe.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "Le lontre di mare si tengono per mano mentre dormono per non separarsi.",
   "notizie": [
+    {
+      "titolo": "Anno nuovo, voglia di partire? Studiare, viaggiare e fare volontariato gratis: la guida alle opportunità europee da salvare",
+      "link": "https://www.greenme.it/viaggi/europa/anno-nuovo-voglia-di-partire-studiare-viaggiare-e-fare-volontariato-gratis-la-guida-alle-opportunita-europee-da-salvare/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/viaggiare-treno.jpg",
+      "data": "29/12/2026",
+      "categoria": "Società",
+      "sommario": "E se tra i buoni propositi del 2027 ci fosse anche quello di partire? Studiare all'estero, attraversare l'Europa in treno o fare volontariato per il Pianeta ..."
+    },
+    {
+      "titolo": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+      "link": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a fer..."
+    },
+    {
+      "titolo": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "22/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at si..."
+    },
+    {
+      "titolo": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
+      "link": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
+      "fonte": "Optimist Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Mondo",
+      "sommario": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of ..."
+    },
+    {
+      "titolo": "A wireless eye implant is helping people with macular degeneration read again",
+      "link": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+      "fonte": "Optimist Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Mondo",
+      "sommario": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of ..."
+    },
+    {
+      "titolo": "Wet coffee waste becomes coal-grade fuel in under two minutes",
+      "link": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
+      "fonte": "Optimist Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Mondo",
+      "sommario": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of ..."
+    },
+    {
+      "titolo": "Researchers build a hemp plastic that rivals PET",
+      "link": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
+      "fonte": "Optimist Daily",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Mondo",
+      "sommario": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of ..."
+    },
     {
       "titolo": "Papa Leone XIV ha un cane in Vaticano: chi è Max, il Chow Chow arrivato in dono dal Perù",
       "link": "https://www.greenme.it/pet/cani/papa-leone-xiv-ha-un-cane-in-vaticano-chi-e-max-il-chow-chow-arrivato-in-dono-dal-peru/",
@@ -19,24 +82,6 @@
       "data": "28/12/2026",
       "categoria": "Società",
       "sommario": "Con il 2030 sempre più vicino, le nuove tavole Istat raccontano progressi discontinui tra energia, povertà, lavoro, istruzione e ambiente"
-    },
-    {
-      "titolo": "Le antiche foreste inghiottite dall'oceano sono diventate \"scogliere di torba\" brulicanti di vita marina",
-      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "22/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Antiche foreste che crescevano sulla costa del Mozambico migliaia di anni fa sono state ritrovate sotto il mare, dove ora brulicano di vita marina a..."
-    },
-    {
-      "titolo": "Questo computer alimentato da batteri diventa più potente man mano che cresce",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "22/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli scienziati hanno creato un computer vivente che utilizza batteri che si moltiplicano rapidamente per esplorare contemporaneamente innumerevoli possibilità matematiche, richiedendo..."
     },
     {
       "titolo": "Enrico Mentana presenta il cagnolino Miele, il “regalo” della redazione del TgLa7: ma quando capiremo che un cucciolo non è un oggetto?",
