@@ -1,7 +1,43 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "Le lontre di mare si tengono per mano mentre dormono per non separarsi.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "Ci sono solo quattro parole nella lingua inglese che terminano in \"dous\": tremendous, horrendous, stupendous e hazardous.",
   "notizie": [
+    {
+      "titolo": "L'esterno dei San Francisco Giants trasforma 2.026 battute in sostegno per i bambini con disabilità",
+      "link": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Mondo",
+      "sommario": "L'esterno dei San Francisco Giants Jung Hoo Lee ha totalizzato 149 valide nella scorsa stagione e ognuna di esse ha significato molto di più di un giro intorno al diamante. Dopo aver mantenuto la sua..."
+    },
+    {
+      "titolo": "La Terra non si è soltanto incrinata, si è anche incurvata. Ed è stato ripreso dalla telecamera",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati che hanno analizzato i sorprendenti filmati del terremoto del 2025 in Myanmar hanno ottenuto le prime prove visive del fatto che le faglie sismiche possono scorrere lungo percorsi curvi..."
+    },
+    {
+      "titolo": "Il velociraptor nascondeva tre nuove specie di dinosauri in bella vista",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Animali",
+      "sommario": "Un nuovo metodo rivoluzionario per identificare le specie fossili ha rivelato che i fossili precedentemente classificati come appartenenti a un'unica specie di Velociraptor in realtà rappres..."
+    },
+    {
+      "titolo": "Le rocce lunari della missione Apollo, risalenti a decenni fa, stanno riscrivendo la storia degli oceani terrestri",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "29/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Le rocce lunari della missione Apollo hanno rivelato che i meteoriti ricchi di acqua arrivati negli ultimi 4 miliardi di anni non avrebbero potuto fornire la maggior parte dell'acqua della Terra. La scoperta..."
+    },
     {
       "titolo": "Anno nuovo, voglia di partire? Studiare, viaggiare e fare volontariato gratis: la guida alle opportunità europee da salvare",
       "link": "https://www.greenme.it/viaggi/europa/anno-nuovo-voglia-di-partire-studiare-viaggiare-e-fare-volontariato-gratis-la-guida-alle-opportunita-europee-da-salvare/",
@@ -19,15 +55,6 @@
       "data": "29/12/2026",
       "categoria": "Mondo",
       "sommario": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a fer..."
-    },
-    {
-      "titolo": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
-      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "22/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at si..."
     },
     {
       "titolo": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
