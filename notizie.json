@@ -1,7 +1,43 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "Nel 1992, 5.840 persone con lesioni correlate ai cuscini sono state ricoverate nei pronto soccorso statunitensi.",
+  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
+  "curiosita": "La salsa Worcestershire è essenzialmente un ketchup alle acciughe.",
   "notizie": [
+    {
+      "titolo": "Papa Leone XIV ha un cane in Vaticano: chi è Max, il Chow Chow arrivato in dono dal Perù",
+      "link": "https://www.greenme.it/pet/cani/papa-leone-xiv-ha-un-cane-in-vaticano-chi-e-max-il-chow-chow-arrivato-in-dono-dal-peru/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Papa-cane.jpg",
+      "data": "28/12/2026",
+      "categoria": "Animali",
+      "sommario": "Papa Leone XIV ha un cane in Vaticano: è Max, un cucciolo di Chow Chow bianco regalato dopo il viaggio in Perù. La sua storia"
+    },
+    {
+      "titolo": "Quanto è davvero sostenibile l’Italia? L’Istat aggiorna 203 misure dell’Agenda 2030 e il bilancio è pieno di contraddizioni",
+      "link": "https://www.greenme.it/lifestyle/costume-e-societa/quanto-e-davvero-sostenibile-litalia-listat-aggiorna-203-misure-dellagenda-2030-e-il-bilancio-e-pieno-di-contraddizioni/",
+      "fonte": "GreenMe",
+      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Rinnovabili-Italia-Agenda-2030.jpg",
+      "data": "28/12/2026",
+      "categoria": "Società",
+      "sommario": "Con il 2030 sempre più vicino, le nuove tavole Istat raccontano progressi discontinui tra energia, povertà, lavoro, istruzione e ambiente"
+    },
+    {
+      "titolo": "Le antiche foreste inghiottite dall'oceano sono diventate \"scogliere di torba\" brulicanti di vita marina",
+      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "22/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Antiche foreste che crescevano sulla costa del Mozambico migliaia di anni fa sono state ritrovate sotto il mare, dove ora brulicano di vita marina a..."
+    },
+    {
+      "titolo": "Questo computer alimentato da batteri diventa più potente man mano che cresce",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "22/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Gli scienziati hanno creato un computer vivente che utilizza batteri che si moltiplicano rapidamente per esplorare contemporaneamente innumerevoli possibilità matematiche, richiedendo..."
+    },
     {
       "titolo": "Enrico Mentana presenta il cagnolino Miele, il “regalo” della redazione del TgLa7: ma quando capiremo che un cucciolo non è un oggetto?",
       "link": "https://www.greenme.it/pet/cani/enrico-mentana-miele/",
@@ -235,42 +271,6 @@
       "data": "23/12/2026",
       "categoria": "Mondo",
       "sommario": "Il recupero dello stadio superiore dello Starship Flight 16 segna la prima volta in cui entrambi gli stadi di un razzo orbitale sono stati recuperati."
-    },
-    {
-      "titolo": "Le antiche foreste inghiottite dall'oceano sono diventate \"scogliere di torba\" brulicanti di vita marina",
-      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-      "fonte": "Good News Network",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "22/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Antiche foreste cresciute sulla costa del Mozambico migliaia di anni fa sono state ritrovate sotto il mare, dove ora brulicano di vita marina a..."
-    },
-    {
-      "titolo": "Questo computer alimentato da batteri diventa più potente man mano che cresce",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "22/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Gli sciotifici hanno creato un computer vivente che utilizza batteri che si moltiplicano rapidamente per esplorare contemporaneamente innumerevoli possibilità matematiche, richiedendo..."
-    },
-    {
-      "titolo": "Volevano farla sposare a soli 13 anni, ma lei ha detto no: la coraggiosa storia di una ragazzina che vive in Salento",
-      "link": "https://www.greenme.it/lifestyle/costume-e-societa/volevano-farla-sposare-a-soli-13-anni-ma-lei-ha-detto-no-la-coraggiosa-storia-di-una-ragazzina-che-vive-in-salento/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/child_marriage.jpg",
-      "data": "22/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Una fotografia pubblicata sui social, un matrimonio deciso dalle famiglie e un’adolescente che trova la forza di chiedere aiuto. Accade in provincia di Lecce..."
-    },
-    {
-      "titolo": "\"Risposta straordinaria\" mentre l'ente di beneficenza raccoglie 13 milioni di sterline per salvare la tenuta storica",
-      "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "22/12/2026",
-      "categoria": "Società",
-      "sommario": "La Woodland Trust si è impegnata a \"proteggere e restaurare\" la storica tenuta di Nannau, a Eryri, nel Galles settentrionale."
     }
   ]
 }
