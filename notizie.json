@@ -1,7 +1,25 @@
 {
-  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
-  "curiosita": "Ci sono solo quattro parole nella lingua inglese che terminano in \"dous\": tremendous, horrendous, stupendous e hazardous.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "I gufi sono gli unici uccelli in grado di vedere il colore blu.",
   "notizie": [
+    {
+      "titolo": "Il legno comune trasformato in un supermateriale trasparente e flessibile che può competere con l'alluminio",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "23/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Alcuni scienziati svedesi hanno trasformato il legno leggero in un materiale straordinariamente resistente, trasparente e flessibile, con un rapporto resistenza-peso paragonabile..."
+    },
+    {
+      "titolo": "Il James Webb individua un minuscolo puntino rosso che potrebbe risolvere il mistero di un gigantesco buco nero",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "23/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il telescopio spaziale James Webb ha individuato il Piccolo Punto Rosso più lontano mai scoperto, risalente a soli 400-500 milioni di anni dopo il Big Bang..."
+    },
     {
       "titolo": "L'esterno dei San Francisco Giants trasforma 2.026 battute in sostegno per i bambini con disabilità",
       "link": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
@@ -271,78 +289,6 @@
       "data": "24/12/2026",
       "categoria": "Mondo",
       "sommario": "Un ex ingegnere della NASA ha sviluppato un sistema per lanciare migliaia di palline di semi sui terreni devastati dalle miniere d’oro. Le prime esperienze s..."
-    },
-    {
-      "titolo": "Fusione nucleare, la Francia stabilisce un nuovo record mondiale: quanto siamo vicini alla svolta?",
-      "link": "https://www.greenme.it/energia/fusione-nucleare-la-francia-stabilisce-un-nuovo-record-mondiale-quanto-siamo-vicini-alla-svolta/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Tokamac-C.Roux-CEA.jpg",
-      "data": "23/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Nuovo traguardo per la fusione nucleare: In Francia il tokamak WEST ha mantenuto il plasma per quasi 39 minuti, stabilendo un record mondiale di energia immessa"
-    },
-    {
-      "titolo": "Il legno comune trasformato in un supermateriale trasparente e flessibile che può competere con l'alluminio",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "23/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Alcuni scienziati svedesi hanno trasformato il legno leggero in un materiale straordinariamente resistente, trasparente e flessibile, con un rapporto resistenza-peso paragonabile..."
-    },
-    {
-      "titolo": "Il James Webb individua un minuscolo puntino rosso che potrebbe risolvere il mistero di un gigantesco buco nero",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "23/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il telescopio spaziale James Webb ha individuato il Piccolo Punto Rosso più lontano mai scoperto, risalente a soli 400-500 milioni di anni dopo il Big Bang..."
-    },
-    {
-      "titolo": "La grande beffa della Legge di Bilancio 2027: milioni alla pesca e agli allevamenti, ma niente fondi per ambiente e benessere animale",
-      "link": "https://www.greenme.it/ambiente/la-grande-beffa-della-legge-di-bilancio-2027-milioni-alla-pesca-e-agli-allevamenti-ma-niente-fondi-per-ambiente-e-benessere-animale/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/legge_bilancio_allevamenti.jpg",
-      "data": "23/12/2026",
-      "categoria": "Animali",
-      "sommario": "Dagli aiuti per le spese veterinarie degli anziani in difficoltà al mancato rifinanziamento del fondo per eliminare le gabbie negli allevamenti, fino alla tu..."
-    },
-    {
-      "titolo": "Visit Emilia ottiene la certificazione GSTC per il turismo",
-      "link": "https://www.greenme.it/esg/visit-emilia-ottiene-la-certificazione-gstc-per-il-turismo/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/11/Visit-Emilia-Trebbia-PC.jpg",
-      "data": "23/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Visit Emilia, che riunisce Parma, Piacenza e Reggio Emilia, ha ricevuto la certificazione GSTC per il turismo sostenibile. Con 8.324 km² è la destinazione ce..."
-    },
-    {
-      "titolo": "Cagnolino rimane con la testa incastrata in un muro: guarda l’emozionante (e delicatissimo) salvataggio dei Vigili del Fuoco a Phoenix",
-      "link": "https://www.greenme.it/pet/cani/cucciolo-testa-incastrata-muro/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/Cucciolo-nel-muro.jpg",
-      "data": "23/12/2026",
-      "categoria": "Mondo",
-      "sommario": "In Arizona il Phoenix Fire Department libera un cucciolo rimasto con la testa incastrata in un muro di cemento: un intervento delicatissimo che si è concluso..."
-    },
-    {
-      "titolo": "È nato un raro (e tenerissimo) cucciolo di giraffa Masai: lo zoo festeggia, ma il suo habitat naturale è dall’altra parte del mondo",
-      "link": "https://www.greenme.it/animali/e-nato-un-raro-e-tenerissimo-cucciolo-di-giraffa-masai-lo-zoo-festeggia-ma-il-suo-habitat-naturale-e-dallaltra-parte-del-mondo/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/giraffa-zootampa.jpg",
-      "data": "23/12/2026",
-      "categoria": "Animali",
-      "sommario": "Lo ZooTampa celebra la nascita del suo primo cucciolo di giraffa Masai. Ma dietro le immagini tenere del piccolo c'è una triste realtà: lo attende una vita i..."
-    },
-    {
-      "titolo": "SpaceX completa il primo recupero completo del razzo Starship",
-      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "fonte": "BBC Science",
-      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
-      "data": "23/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Il recupero dello stadio superiore dello Starship Flight 16 segna la prima volta in cui entrambi gli stadi di un razzo orbitale sono stati recuperati."
     }
   ]
 }
