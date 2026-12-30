@@ -1,7 +1,34 @@
 {
-  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
-  "curiosita": "In Svezia esiste la 'Fika': prendersi una pausa caffè per godersi le cose belle della vita.",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
+  "curiosita": "Winston Churchill nacque in un bagno delle donne durante un ballo.",
   "notizie": [
+    {
+      "titolo": "Un runner si prepara per la 365ª mezza maratona di beneficenza alla vigilia di Capodanno",
+      "link": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "30/12/2026",
+      "categoria": "Società",
+      "sommario": "Mark Allison corre una mezza maratona ogni giorno dal 1° gennaio, raccogliendo circa 10.300 dollari per un ospizio in memoria della sua famiglia. Ha intenzione di completare le sue 3..."
+    },
+    {
+      "titolo": "La deforestazione in due degli ecosistemi critici del Brasile rallenta al livello più basso mai registrato nel 2026",
+      "link": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "30/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Il Brasile ha registrato i livelli più bassi di deforestazione sia nella foresta pluviale amazzonica sia nella vicina savana del Cerrado dall'inizio del monitoraggio. L'Amazzonia..."
+    },
+    {
+      "titolo": "WasteBar trasforma i mozziconi di sigaretta in valuta alimentare nei Paesi Bassi",
+      "link": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+      "fonte": "Optimist Daily",
+      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "data": "30/12/2026",
+      "categoria": "Mondo",
+      "sommario": "A CURA DELLA REDAZIONE DI OPTIMIST DAILY Per molte persone nel 2026, fare del bene e guadagnare denaro hanno smesso di sembrare due aspetti contrapposti. Ecco le nostre storie di business migliori del 2026..."
+    },
     {
       "titolo": "Boom delle batterie, ma manca il riciclo: entro il 2030 sarà emergenza rifiuti",
       "link": "https://www.rinnovabili.it/clima-e-ambiente/inquinamento/rifiuti-di-batterie-allarme-onu-boom-tossico-entro-2030/",
@@ -19,15 +46,6 @@
       "data": "30/12/2026",
       "categoria": "Mondo",
       "sommario": "Elettroliti al litio in grado di scindere le molecole di azoto potrebbero contribuire a produrre ammoniaca in reattori alimentati a elettricità.\nL'articolo A..."
-    },
-    {
-      "titolo": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
-      "data": "23/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable ..."
     },
     {
       "titolo": "What is the state of wildlife and nature in the West?",
