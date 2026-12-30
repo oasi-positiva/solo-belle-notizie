@@ -1,24 +1,42 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "I gufi sono gli unici uccelli in grado di vedere il colore blu.",
+  "citazione": "Ogni giorno è una nuova opportunità. 🌅",
+  "curiosita": "In Svezia esiste la 'Fika': prendersi una pausa caffè per godersi le cose belle della vita.",
   "notizie": [
     {
-      "titolo": "Il legno comune trasformato in un supermateriale trasparente e flessibile che può competere con l'alluminio",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-      "data": "23/12/2026",
-      "categoria": "Mondo",
-      "sommario": "Alcuni scienziati svedesi hanno trasformato il legno leggero in un materiale straordinariamente resistente, trasparente e flessibile, con un rapporto resistenza-peso paragonabile..."
+      "titolo": "Boom delle batterie, ma manca il riciclo: entro il 2030 sarà emergenza rifiuti",
+      "link": "https://www.rinnovabili.it/clima-e-ambiente/inquinamento/rifiuti-di-batterie-allarme-onu-boom-tossico-entro-2030/",
+      "fonte": "Rinnovabili.it",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "30/12/2026",
+      "categoria": "Società",
+      "sommario": "Un rapporto delle Nazioni Unite afferma che il mondo sta faticando a far fronte alle conseguenze di un «boom senza precedenti» delle batterie.\nL'articolo Boo..."
     },
     {
-      "titolo": "Il James Webb individua un minuscolo puntino rosso che potrebbe risolvere il mistero di un gigantesco buco nero",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-      "fonte": "Science Daily",
+      "titolo": "Ammoniaca elettrica: meno emissioni dai fertilizzanti",
+      "link": "https://www.rinnovabili.it/clima-e-ambiente/inquinamento/ammoniaca-sostenibile-elettrica-meno-emissioni-dai-fertilizzanti/",
+      "fonte": "Rinnovabili.it",
       "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "30/12/2026",
+      "categoria": "Mondo",
+      "sommario": "Elettroliti al litio in grado di scindere le molecole di azoto potrebbero contribuire a produrre ammoniaca in reattori alimentati a elettricità.\nL'articolo A..."
+    },
+    {
+      "titolo": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
       "data": "23/12/2026",
       "categoria": "Mondo",
-      "sommario": "Il telescopio spaziale James Webb ha individuato il Piccolo Punto Rosso più lontano mai scoperto, risalente a soli 400-500 milioni di anni dopo il Big Bang..."
+      "sommario": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable ..."
+    },
+    {
+      "titolo": "What is the state of wildlife and nature in the West?",
+      "link": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+      "fonte": "BBC Science",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "30/12/2026",
+      "categoria": "Mondo",
+      "sommario": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers."
     },
     {
       "titolo": "L'esterno dei San Francisco Giants trasforma 2.026 battute in sostegno per i bambini con disabilità",
