@@ -1,7 +1,16 @@
 {
-  "citazione": "Prenditi una pausa. Il mondo può aspettare. ☕",
+  "citazione": "Sii gentile con te stesso oggi. Te lo meriti. ✨",
   "curiosita": "Le lontre di mare si tengono per mano mentre dormono per non separarsi.",
   "notizie": [
+    {
+      "titolo": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+      "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "31/12/2026",
+      "categoria": "Mondo",
+      "sommario": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, ..."
+    },
     {
       "titolo": "I salvataggi e le liberazioni di animali più emozionanti del 2026: 8 storie che ti scalderanno il cuore",
       "link": "https://www.greenme.it/animali/salvataggi-piu-emozionanti-2026/",
