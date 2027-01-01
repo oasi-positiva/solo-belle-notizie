@@ -1,7 +1,34 @@
 {
-  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
-  "curiosita": "In Francia, un bambino di cinque anni può acquistare una bevanda alcolica in un bar",
+  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
+  "curiosita": "Shirley Temple aveva sempre 56 boccoli nei capelli.",
   "notizie": [
+    {
+      "titolo": "Gli Evanescence raccolgono oltre 500.000 dollari per beneficenza con il loro tour del 2026",
+      "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+      "fonte": "Good News Network",
+      "immagine": "https://images.unsplash.com/photo-1470071131384-001b85755536?w=800&q=80",
+      "data": "01/01/2027",
+      "categoria": "Società",
+      "sommario": "Gli Evanescence e i loro fan hanno raccolto oltre 500.000 dollari durante il tour del 2026, con una donazione per ogni biglietto del concerto destinata a persone affette da gravi malattie e..."
+    },
+    {
+      "titolo": "Per la prima volta, gli scienziati individuano due tipi di cellule cerebrali collegate alla depressione",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+      "data": "01/01/2027",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli scienziati hanno identificato due tipi di cellule cerebrali con un'attività genica alterata nelle persone affette da depressione, rivelando disfunzioni nei sistemi che regolano l'umore..."
+    },
+    {
+      "titolo": "Il CERN potrebbe aver appena scoperto la struttura nascosta dello spazio vuoto",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "01/01/2027",
+      "categoria": "Scienza & Tech",
+      "sommario": "Gli scienziati del Large Hadron Collider del CERN potrebbero aver scoperto la prima prova di un misterioso fenomeno previsto dai fisici quasi 50 anni fa. Le..."
+    },
     {
       "titolo": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
       "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
