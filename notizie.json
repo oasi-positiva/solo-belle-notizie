@@ -1,7 +1,16 @@
 {
-  "citazione": "Il sorriso è la curva che raddrizza ogni cosa. 😊",
-  "curiosita": "Shirley Temple aveva sempre 56 boccoli nei capelli.",
+  "citazione": "Fai un respiro profondo. Tutto andrà bene. 🌿",
+  "curiosita": "Il battito cardiaco di due persone che si amano si sincronizza se si guardano negli occhi.",
   "notizie": [
+    {
+      "titolo": "L'intelligenza artificiale potrebbe aver risolto uno dei più grandi misteri della matematica, ma nessun essere umano ne comprende la dimostrazione",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "fonte": "Science Daily",
+      "immagine": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=80",
+      "data": "26/12/2026",
+      "categoria": "Scienza & Tech",
+      "sommario": "Dopo oltre 165 anni, uno dei problemi irrisolti più famosi della matematica potrebbe finalmente aver trovato una soluzione. Il matematico Levent Alpöge ha utilizzato l'intelligenza artificiale per produrre..."
+    },
     {
       "titolo": "Gli Evanescence raccolgono oltre 500.000 dollari per beneficenza con il loro tour del 2026",
       "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
@@ -271,24 +280,6 @@
       "data": "27/12/2026",
       "categoria": "Animali",
       "sommario": "Le norme proposte consentirebbero ai progetti di ripristino di generare crediti di carbonio che potrebbero essere venduti alle imprese."
-    },
-    {
-      "titolo": "Il miracolo dell’Orinoco: 19 giganteschi coccodrilli tornano in libertà dopo essere arrivati sull’orlo dell’estinzione",
-      "link": "https://www.greenme.it/animali/animali-selvatici/colombia-19-coccodrilli-tornano-in-liberta/",
-      "fonte": "GreenMe",
-      "immagine": "https://www.greenme.it/wp-content/uploads/2026/12/coccodrillo-Orinoco.jpg",
-      "data": "26/12/2026",
-      "categoria": "Mondo",
-      "sommario": "La Colombia ha liberato nell'Orinoco 19 grandi coccodrilli adulti, specie vicina all'estinzione per la caccia alla pelle. È la prima reintroduzione di esempl..."
-    },
-    {
-      "titolo": "L'intelligenza artificiale potrebbe aver risolto uno dei più grandi misteri della matematica, ma nessun essere umano ne comprende la dimostrazione",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-      "fonte": "Science Daily",
-      "immagine": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
-      "data": "26/12/2026",
-      "categoria": "Scienza & Tech",
-      "sommario": "Dopo oltre 165 anni, uno dei problemi irrisolti più famosi della matematica potrebbe finalmente aver trovato una soluzione. Il matematico Levent Alpöge ha utilizzato l'intelligenza artificiale per produrre..."
     }
   ]
 }
